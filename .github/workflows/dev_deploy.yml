@@ -6,6 +6,8 @@ on:
 
 jobs:
   push_to_registry:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
 
     steps:
