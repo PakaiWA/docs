@@ -7,7 +7,13 @@ class UniqueHeadCounter < Middleman::Renderers::MiddlemanRedcarpetHTML
     @head_count = {}
   end
   def header(text, header_level)
-    friendly_text = text.gsub(/<[^>]*>/,"").parameterize
+    stripped_text = text
+    previous = nil
+    while stripped_text != previous
+      previous = stripped_text
+      stripped_text = stripped_text.gsub(/<[^>]*>/, "")
+    end
+    friendly_text = stripped_text.parameterize
     if friendly_text.strip.length == 0
       # Looks like parameterize removed the whole thing! It removes many unicode
       # characters like Chinese and Russian. To get a unique URL, let's just
