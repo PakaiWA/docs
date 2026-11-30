@@ -8,7 +8,7 @@ class NestingUniqueHeadCounter < Middleman::Renderers::MiddlemanRedcarpetHTML
   end
 
   def header(text, header_level)
-    friendly_text = text.gsub(/<[^>]*>/,"").parameterize
+    friendly_text = strip_tags_repeatedly(text).parameterize
     @@headers_history[header_level] = text.parameterize
 
     if header_level > 1
@@ -18,5 +18,17 @@ class NestingUniqueHeadCounter < Middleman::Renderers::MiddlemanRedcarpetHTML
     end
 
     return "<h#{header_level} id='#{friendly_text}'>#{text}</h#{header_level}>"
+  end
+
+  private
+
+  def strip_tags_repeatedly(input)
+    previous = nil
+    sanitized = input.to_s
+    while sanitized != previous
+      previous = sanitized
+      sanitized = sanitized.gsub(/<[^>]*>/, "")
+    end
+    sanitized
   end
 end
