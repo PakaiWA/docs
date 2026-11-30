@@ -77,9 +77,9 @@ GEM
     middleman-sprockets (4.1.1)
       middleman-core (~> 4.0)
       sprockets (>= 3.0)
-    middleman-syntax (3.3.0)
+    middleman-syntax (3.6.2)
       middleman-core (>= 3.2)
-      rouge (~> 3.2)
+      rouge (>= 3.2, < 5)
     mini_portile2 (2.8.0)
     minitest (5.17.0)
     nokogiri (1.13.9)
@@ -100,7 +100,7 @@ GEM
       ffi (~> 1.0)
     redcarpet (3.6.0)
     rexml (3.2.5)
-    rouge (3.30.0)
+    rouge (4.7.0)
     sass (3.7.4)
       sass-listen (~> 4.0.0)
     sass-listen (4.0.0)
@@ -134,7 +134,7 @@ DEPENDENCIES
   middleman-syntax (~> 3.2)
   nokogiri (~> 1.13.3)
   redcarpet (~> 3.6.0)
-  rouge (~> 3.21)
+  rouge (~> 4.7)
   sass
   webrick
 
