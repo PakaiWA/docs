@@ -1,5 +1,5 @@
 ---
-title: Reference API PakaiWA.web.id
+title: Reference API PakaiWA
 
 language_tabs:
   - shell
@@ -39,7 +39,7 @@ Pada setiap endpoint API di sebelah kanan terdapat keterangan dan contoh cara pe
 Layanan ini memerlukan akun WhatsApp yang aktif, dimana Anda perlu melakukan scan QR code terlebih dahulu untuk melakukan *pairing device* antara WhatsApp Anda dengan API PakaiWA.web.id. Prosesnya mirip dengan WhatsApp Web karena dibalik layar API PakaiWA.web.id memanfaatkan WhatsApp Web untuk berkomunkasi dengan perangkat WhatsApp Anda.
 
 <aside class="notice">
-Layanan ini TIDAK terafiliasi secara resmi dengan WhatsApp atau Meta. Jika Anda memiliki pertanyaan silahkan kirim email ke rio@pakaiwa.web.id.
+Layanan ini TIDAK terafiliasi secara resmi dengan WhatsApp atau Meta. Jika Anda memiliki pertanyaan silahkan kirim email ke support@pakaiwa.web.id.
 </aside>
 
 # Status
@@ -1046,7 +1046,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -d '
 {
   "phone_number": "6281234567890",
-  "message": "https://rioastamal.net/portfolio/img/rioastamal.jpg",
+  "message": "https://kanggara.my.id/portfolio/img/kanggara.jpg",
   "device_id": "iphone-x-pro",
   "message_type": "image",
   "caption": "Foto Profil"
@@ -1059,7 +1059,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
 (async function() {
   const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
-    message: 'https://rioastamal.net/portfolio/img/rioastamal.jpg',
+    message: 'https://kanggara.my.id/portfolio/img/kanggara.jpg',
     phone_number: '6281234567890',
     message_type: 'image',
     device_id: 'iphone-x-pro',
@@ -1093,7 +1093,7 @@ try {
     'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
-      'message' => 'https://rioastamal.net/portfolio/img/rioastamal.jpg',
+      'message' => 'https://kanggara.my.id/portfolio/img/kanggara.jpg',
       'phone_number' => '6281234567890',
       'message_type' => 'image',
       'device_id' => 'iphone-x-pro',
@@ -1117,7 +1117,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -d '
 {
   "phone_number": "6281234567890",
-  "message": "https://rioastamal.net/files/ebook/dasar2-web-programming-1.0.pdf",
+  "message": "https://kanggara.my.id/files/ebook/dasar2-web-programming-1.0.pdf",
   "device_id": "iphone-x-pro",
   "message_type": "document",
   "caption": "ebook.pdf"
@@ -1129,7 +1129,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
 (async function() {
   const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
-    message: 'https://rioastamal.net/files/ebook/dasar2-web-programming-1.0.pdf',
+    message: 'https://kanggara.my.id/files/ebook/dasar2-web-programming-1.0.pdf',
     phone_number: '6281234567890',
     message_type: 'document',
     device_id: 'iphone-x-pro',
@@ -1163,7 +1163,7 @@ try {
     'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
-      'message' => 'https://rioastamal.net/files/ebook/dasar2-web-programming-1.0.pdf',
+      'message' => 'https://kanggara.my.id/files/ebook/dasar2-web-programming-1.0.pdf',
       'phone_number' => '6281234567890',
       'message_type' => 'document',
       'device_id' => 'iphone-x-pro',
@@ -2022,7 +2022,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/batch-messages' \
       "message_type": "text"
     },
     {
-      "message": "https://rioastamal.net/portfolio/img/rioastamal.jpg",
+      "message": "https://kanggara.my.id/portfolio/img/kanggara.jpg",
       "caption": "Hello from api.pakaiwa.web.id - #2",
       "phone_number": "6281234567890-1628639662",
       "is_group_message": true,
@@ -2048,7 +2048,7 @@ curl -X POST 'https://api.pakaiwa.web.id/v1/batch-messages' \
       },
       {
         // Scheduled image message
-        message: 'https://rioastamal.net/portfolio/img/rioastamal.jpg?build=202001140325',
+        message: 'https://kanggara.my.id/portfolio/img/kanggara.jpg?build=202001140325',
         caption: 'Hello from api.pakaiwa.web.id - #2',
         phone_number: '6281234567890-1628639662',
         is_group_message: true,
@@ -2094,7 +2094,7 @@ try {
         ],
         [
           // Scheduled image message
-          'message' => 'https://rioastamal.net/portfolio/img/rioastamal.jpg?build=202001140325',
+          'message' => 'https://kanggara.my.id/portfolio/img/kanggara.jpg?build=202001140325',
           'caption' => 'Hello from api.pakaiwa.web.id - #2',
           'phone_number' => '6281234567890-1628639662',
           'is_group_message' => true,
