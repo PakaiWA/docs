@@ -27,6 +27,7 @@ ready do
   require './lib/multilang.rb'
 end
 
+require './lib/sprockets_patch.rb'
 activate :sprockets
 
 activate :autoprefixer do |config|
