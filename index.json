@@ -11,13 +11,13 @@
 		},
 		"license": {
 			"name": "MIT",
-			"url": "https://docs.restwa.my.id/LICENSE.md"
+			"url": "https://pakaiwa.web.id/docs/LICENSE.md"
 		}
 	},
 	"servers": [
 		{
 			"description": "Unofficial WhatsApp API",
-			"url": "https://{environment}.restwa.my.id/v1",
+			"url": "https://{environment}.pakaiwa.web.id/v1",
 			"variables": {
 				"environment": {
 					"description": "Server Environment",
@@ -29,7 +29,7 @@
 	],
 	"externalDocs": {
 		"description": "Find out more about WhatsAPI",
-		"url": "https://docs.restwa.my.id"
+		"url": "https://pakaiwa.web.id/docs"
 	},
 	"paths": {
 		"/devices": {
