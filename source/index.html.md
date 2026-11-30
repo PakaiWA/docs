@@ -1,5 +1,5 @@
 ---
-title: Reference API KirimWA.id
+title: Reference API PakaiWA.web.id
 
 language_tabs:
   - shell
@@ -7,7 +7,7 @@ language_tabs:
   - php
 
 toc_footers:
-  - <a href='https://developer.kirimwa.id/'>Daftar untuk mendapatkan API Token</a>
+  - <a href='https://developer.pakaiwa.web.id/'>Daftar untuk mendapatkan API Token</a>
   - <a href='https://code.lord.io/slate/'>Documentation Powered by Slate</a>
 
 search: true
@@ -16,69 +16,69 @@ code_clipboard: true
 
 meta:
   - name: description
-    content: Reference API KirimWA.id - Unofficial WhatsApp API Gateway
+    content: Reference API PakaiWA.web.id - Unofficial WhatsApp API Gateway
 ---
 
 # Pengenalan
 
-API KirimWA.id adalah sebuah layanan unofficial WhatsApp API Gateway. Dengan API KirimWA.id Anda dapat melakukan otomasi pengiriman pesan WhatsApp lewat HTTP request. API KirimWA.id dapat digunakan untuk mengirim link konfirmasi, OTP, alert, dan berbagai notifikasi yang sesuai dengan keingingan.
+API PakaiWA.web.id adalah sebuah layanan unofficial WhatsApp API Gateway. Dengan API PakaiWA.web.id Anda dapat melakukan otomasi pengiriman pesan WhatsApp lewat HTTP request. API PakaiWA.web.id dapat digunakan untuk mengirim link konfirmasi, OTP, alert, dan berbagai notifikasi yang sesuai dengan keingingan.
 
-Langkah-langkah yang harus dilakukan untuk mulai menggunakan API KirimWA.id adalah:
+Langkah-langkah yang harus dilakukan untuk mulai menggunakan API PakaiWA.web.id adalah:
 
-1. [Daftar](https://developer.kirimwa.id/) untuk mendapatkan API Token
-2. Tambahkan device pada API KirimWA.id
-3. Hubungkan atau *pairing* device WhatsApp dengan API KirimWA.id
-4. Mulai mengirimkan pesan WhatsApp dengan API KirimWA.id
+1. [Daftar](https://developer.pakaiwa.web.id/) untuk mendapatkan API Token
+2. Tambahkan device pada API PakaiWA.web.id
+3. Hubungkan atau *pairing* device WhatsApp dengan API PakaiWA.web.id
+4. Mulai mengirimkan pesan WhatsApp dengan API PakaiWA.web.id
 
 Langkah opsional berikutnya:
 
 1. Menambahkan webhook agar ketika pengiriman pesan selesai maka aplikasi Anda otomatis akan mendapatkan pemberitahuan.
 
-Pada setiap endpoint API di sebelah kanan terdapat keterangan dan contoh cara penggunaannya di API KirimWA.id.
+Pada setiap endpoint API di sebelah kanan terdapat keterangan dan contoh cara penggunaannya di API PakaiWA.web.id.
 
-Layanan ini memerlukan akun WhatsApp yang aktif, dimana Anda perlu melakukan scan QR code terlebih dahulu untuk melakukan *pairing device* antara WhatsApp Anda dengan API KirimWA.id. Prosesnya mirip dengan WhatsApp Web karena dibalik layar API KirimWA.id memanfaatkan WhatsApp Web untuk berkomunkasi dengan perangkat WhatsApp Anda.
+Layanan ini memerlukan akun WhatsApp yang aktif, dimana Anda perlu melakukan scan QR code terlebih dahulu untuk melakukan *pairing device* antara WhatsApp Anda dengan API PakaiWA.web.id. Prosesnya mirip dengan WhatsApp Web karena dibalik layar API PakaiWA.web.id memanfaatkan WhatsApp Web untuk berkomunkasi dengan perangkat WhatsApp Anda.
 
 <aside class="notice">
-Layanan ini TIDAK terafiliasi secara resmi dengan WhatsApp atau Meta. Jika Anda memiliki pertanyaan silahkan kirim email ke rio@kirimwa.id.
+Layanan ini TIDAK terafiliasi secara resmi dengan WhatsApp atau Meta. Jika Anda memiliki pertanyaan silahkan kirim email ke rio@pakaiwa.web.id.
 </aside>
 
 # Status
 
 **CATATAN PENTING**
 
-Saat ini layanan API KirimWA.id masih dalam tahap **developer preview** sehingga tidak direkomendasikan untuk penggunaan pada **production**. Dalam tahap ini mungkin akan banyak perubahan karena bug fixes dan fitur-fitur baru akan dihadirkan secara cepat. Selalu pantau halaman ini berkala untuk update terbaru.
+Saat ini layanan API PakaiWA.web.id masih dalam tahap **developer preview** sehingga tidak direkomendasikan untuk penggunaan pada **production**. Dalam tahap ini mungkin akan banyak perubahan karena bug fixes dan fitur-fitur baru akan dihadirkan secara cepat. Selalu pantau halaman ini berkala untuk update terbaru.
 
 Layanan disediakan secara GRATIS saat ini namun dapat berubah sewaktu-waktu dimasa yang akan datang. Perubahan tentunya akan diberitahukan kepada para pengembang yang telah menggunakan layanan ini.
 
-Versi mayor dari API KirimWA.id saat ini adalah `v1` sehingga setiap API request akan memiliki prefix `/v1`.
+Versi mayor dari API PakaiWA.web.id saat ini adalah `v1` sehingga setiap API request akan memiliki prefix `/v1`.
 
-`https://api.kirimwa.id/v1`
+`https://api.pakaiwa.web.id/v1`
 
 # Otentikasi
 
-API KirimWA.id menggunakan API Token untuk melakukan otentikasi setiap request yang masuk. Untuk mendapatkan API Token silahkan mendaftar pada halaman [developer.kirimwa.id](https://developer.kirimwa.id). Untuk otentikasi API KirimWA.id mengharapkan API Token dikirim lewat `Authorization` header atau lewat query string parameter `access_token`.
+API PakaiWA.web.id menggunakan API Token untuk melakukan otentikasi setiap request yang masuk. Untuk mendapatkan API Token silahkan mendaftar pada halaman [developer.pakaiwa.web.id](https://developer.pakaiwa.web.id). Untuk otentikasi API PakaiWA.web.id mengharapkan API Token dikirim lewat `Authorization` header atau lewat query string parameter `access_token`.
 
-`curl -H 'Authorization: Bearer API_TOKEN' https://api.kirimwa.id/v1`
+`curl -H 'Authorization: Bearer API_TOKEN' https://api.pakaiwa.web.id/v1`
 
 
 Atau
 
 
-`curl https://api.kirimwa.id/v1/?access_token=API_TOKEN`
+`curl https://api.pakaiwa.web.id/v1/?access_token=API_TOKEN`
 
 <aside class="notice">
-Nantinya Anda harus mengganti `API_TOKEN` dengan API Token yang Anda peroleh setelah mendaftar di developer portal Kirimwa.id. Alamat API URL untuk versi Pro dan Enterprise bisa berbeda dari `api.kirimwa.id`.
+Nantinya Anda harus mengganti `API_TOKEN` dengan API Token yang Anda peroleh setelah mendaftar di developer portal PakaiWA.web.id. Alamat API URL untuk versi Pro dan Enterprise bisa berbeda dari `api.pakaiwa.web.id`.
 </aside>
 
 <aside class="notice">
-Kami menomorsatukan keamanan untuk itu API KirimWA.id hanya berjalan pada protokol HTTPS untuk memastikan bahwa komunikasi antara Anda dan server API KirimWA.id terenkripsi.
+Kami menomorsatukan keamanan untuk itu API PakaiWA.web.id hanya berjalan pada protokol HTTPS untuk memastikan bahwa komunikasi antara Anda dan server API PakaiWA.web.id terenkripsi.
 </aside>
 
 # Contoh Integrasi
 
 ```shell
 # Lihat pada tab Node.js atau PHP untuk melihat
-# contoh fungsi apiKirimWaRequest() yang
+# contoh fungsi apiPakaiWaRequest() yang
 # digunakan pada dokumentasi ini.
 ```
 
@@ -86,12 +86,12 @@ Kami menomorsatukan keamanan untuk itu API KirimWA.id hanya berjalan pada protok
 const https = require('https');
 
 /**
- * Make request to API KirimWA.id
+ * Make request to API PakaiWA.web.id
  *
  * @param Object params
  * @return Promise
  */
-function apiKirimWaRequest(params)
+function apiPakaiWaRequest(params)
 {
   return new Promise((resolve, reject) => {
     let responseBody = '';
@@ -137,13 +137,13 @@ function apiKirimWaRequest(params)
 <?php
 
 /**
- * Make a request to API KirimWA.id
+ * Make a request to API PakaiWA.web.id
  *
  * @param Array $params
  * @return Array
  * @throws Exception
  */
-function apiKirimWaRequest(array $params) {
+function apiPakaiWaRequest(array $params) {
   $httpStreamOptions = [
     'method' => $params['method'] ?? 'GET',
     'header' => [
@@ -184,20 +184,20 @@ function apiKirimWaRequest(array $params) {
 }
 ```
 
-Silahkan lihat pada tab sebelah kanan untuk melihat contoh sederhana sebuah fungsi untuk melakukan integrasi dengan API KirimWA.id dengan bahasa pemrograman tertentu.
+Silahkan lihat pada tab sebelah kanan untuk melihat contoh sederhana sebuah fungsi untuk melakukan integrasi dengan API PakaiWA.web.id dengan bahasa pemrograman tertentu.
 
 Saat ini contoh yang kami sediakan adalah untuk cURL, runtime [Node.js (Javascript)](?javascript#contoh-integrasi) dan [PHP](?php#contoh-integrasi). Anda dapat menggunakan pustaka lain, tidak harus mengikuti contoh yang diberikan sebagai contoh pada PHP Anda dapat menggunakan libCURL atau Guzzle.
 
-Untuk bahasa pemrograman lain Anda dapat memanfaatkan pustaka HTTP client dari masing-masing bahasa pemrograman untuk melakukan integrasi dengan API KirimWA.id.
+Untuk bahasa pemrograman lain Anda dapat memanfaatkan pustaka HTTP client dari masing-masing bahasa pemrograman untuk melakukan integrasi dengan API PakaiWA.web.id.
 
 # Devices
 
-Sebelum dapat mengirim pesan menggunakan API KirimWA.id maka Anda perlu menambahkan device terlebih dahulu. Anda dapat memiliki lebih dari satu device pada API KirimWA.id. Sebuah device harusnya terasosiasi dengan sebuah nomor WhatsApp.
+Sebelum dapat mengirim pesan menggunakan API PakaiWA.web.id maka Anda perlu menambahkan device terlebih dahulu. Anda dapat memiliki lebih dari satu device pada API PakaiWA.web.id. Sebuah device harusnya terasosiasi dengan sebuah nomor WhatsApp.
 
 ## POST /devices
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/devices' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/devices' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -207,9 +207,9 @@ curl -X POST 'https://api.kirimwa.id/v1/devices' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/devices');
+  const url = new URL('https://api.pakaiwa.web.id/v1/devices');
   const reqParams = {
     token: process.env.API_TOKEN,
     url: url,
@@ -220,7 +220,7 @@ curl -X POST 'https://api.kirimwa.id/v1/devices' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -232,18 +232,18 @@ curl -X POST 'https://api.kirimwa.id/v1/devices' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/devices',
+    'url' => 'https://api.pakaiwa.web.id/v1/devices',
     'method' => 'POST',
     'payload' => json_encode([
       'device_id' => 'iphone-x-pro'
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -263,12 +263,12 @@ Content-Type: application/json
   "status": "disconnected",
   "created_at": "2021-07-09T15:11:53.657Z",
   "meta": {
-    "location": "https://api.kirimwa.id/v1/devices/iphone-x-pro"
+    "location": "https://api.pakaiwa.web.id/v1/devices/iphone-x-pro"
   }
 }
 ```
 
-Endpoint ini untuk menambahkan device baru yang bisa digunakan untuk pairing ke API KirimWA.id.
+Endpoint ini untuk menambahkan device baru yang bisa digunakan untuk pairing ke API PakaiWA.web.id.
 
 ### Header Parameter
 
@@ -288,14 +288,14 @@ Body dalam bentuk JSON.
 ## GET /devices
 
 ```shell
-curl 'https://api.kirimwa.id/v1/devices' \
+curl 'https://api.pakaiwa.web.id/v1/devices' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/devices');
+  const url = new URL('https://api.pakaiwa.web.id/v1/devices');
   // url.searchParams.set('start_key', 'Enter start_key here');
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -303,7 +303,7 @@ curl 'https://api.kirimwa.id/v1/devices' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -315,14 +315,14 @@ curl 'https://api.kirimwa.id/v1/devices' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/devices'
+    'url' => 'https://api.pakaiwa.web.id/v1/devices'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -367,13 +367,13 @@ Content-Type: application/json
 > Untuk merequest halaman berikutnya dapat digunakan nilai dari parameter `last_key` sebagai input untuk parameter `start_key`.
 
 ```shell
-curl 'https://api.kirimwa.id/v1/devices?start_key=zenfone-red-1'
+curl 'https://api.pakaiwa.web.id/v1/devices?start_key=zenfone-red-1'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/devices');
+  const url = new URL('https://api.pakaiwa.web.id/v1/devices');
   url.searchParams.set('start_key', 'zenfone-red-1');
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -381,7 +381,7 @@ curl 'https://api.kirimwa.id/v1/devices?start_key=zenfone-red-1'
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -393,15 +393,15 @@ curl 'https://api.kirimwa.id/v1/devices?start_key=zenfone-red-1'
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query(['start_key' => 'zenfone-red-1']);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/devices?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/devices?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -425,15 +425,15 @@ Endpoint ini untuk melihat semua devices yang sudah dibuat oleh akun Anda. Maksi
 ## GET /devices/DEVICE_ID
 
 ```shell
-curl 'https://api.kirimwa.id/v1/devices/iphone-x-pro' \
+curl 'https://api.pakaiwa.web.id/v1/devices/iphone-x-pro' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const deviceId = process.env.DEVICE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/devices/' + deviceId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/devices/' + deviceId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -441,7 +441,7 @@ curl 'https://api.kirimwa.id/v1/devices/iphone-x-pro' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -453,14 +453,14 @@ curl 'https://api.kirimwa.id/v1/devices/iphone-x-pro' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprint('https://api.kirimwa.id/v1/devices/%s', getenv('DEVICE_ID'))
+    'url' => sprint('https://api.pakaiwa.web.id/v1/devices/%s', getenv('DEVICE_ID'))
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -497,14 +497,14 @@ Endpoint ini digunakan untuk mendapatkan informasi pada sebuah device berdasarka
 ## DELETE /devices/DEVICE_ID
 
 ```shell
-curl -X DELETE 'https://api.kirimwa.id/v1/devices/iphone-x-pro'
+curl -X DELETE 'https://api.pakaiwa.web.id/v1/devices/iphone-x-pro'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const deviceId = process.env.DEVICE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/devices/' + deviceId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/devices/' + deviceId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -513,7 +513,7 @@ curl -X DELETE 'https://api.kirimwa.id/v1/devices/iphone-x-pro'
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -525,15 +525,15 @@ curl -X DELETE 'https://api.kirimwa.id/v1/devices/iphone-x-pro'
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/devices/%s', getenv('DEVICE_ID')),
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/devices/%s', getenv('DEVICE_ID')),
     'method' => 'DELETE'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -560,14 +560,14 @@ Endpoint ini digunakan untuk menghapus sebuah device berdasarkan DEVICE_ID. Sete
 
 ```shell
 curl -s \
-  'https://api.kirimwa.id/v1/qr?device_id=DEVICE_ID'
+  'https://api.pakaiwa.web.id/v1/qr?device_id=DEVICE_ID'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
     const deviceId = process.env.DEVICE_ID;
-    const url = new URL('https://api.kirimwa.id/v1/qr');
+    const url = new URL('https://api.pakaiwa.web.id/v1/qr');
     url.searchParams.set('device_id', deviceId);
 
     const reqParams = {
@@ -576,7 +576,7 @@ curl -s \
     };
 
     try {
-      const { body, response } = await apiKirimWaRequest(reqParams);
+      const { body, response } = await apiPakaiWaRequest(reqParams);
       console.log(body);
     } catch (error) {
       console.error('Something went wrong', {
@@ -588,15 +588,15 @@ curl -s \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query(['device_id' => getenv('DEVICE_ID')]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/qr?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/qr?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -613,11 +613,11 @@ Content-Type: application/json
 ```json
 {
   "qr_code": "1@U2tS5Q1elzj6Y7IAKDurwvja47SQz8bvW24fb43r3n+gPC4PN1iSNlGLizlfGsrHSD/M6ym6/aYiYw==,xXlcsqVquva7/1c2g8wAZkWdnk2el5tHWh7MWUW2UTc=,v+P3exsbB1W62wX3Vn4dcC==",
-  "image_url": "https://api.kirimwa.id/v1/qr/show?qrcode=1%40U2tS5Q1elzj6Y7IAKDurwvja47SQz8bvW24fb43r3n%2BgPC4PN1iSNlGLizlfGsrHSD%2FM6ym6%2FaYiYw%3D%3D%2CxXlcsqVquva7%2F1c2g8wAZkWdnk2el5tHWh7MWUW2UTc%3D%2Cv%2BP3exsbB1W62wX3Vn4dcC%3D%3D&device_id=YOUR_DEVICE_ID"
+  "image_url": "https://api.pakaiwa.web.id/v1/qr/show?qrcode=1%40U2tS5Q1elzj6Y7IAKDurwvja47SQz8bvW24fb43r3n%2BgPC4PN1iSNlGLizlfGsrHSD%2FM6ym6%2FaYiYw%3D%3D%2CxXlcsqVquva7%2F1c2g8wAZkWdnk2el5tHWh7MWUW2UTc%3D%2Cv%2BP3exsbB1W62wX3Vn4dcC%3D%3D&device_id=YOUR_DEVICE_ID"
 }
 ```
 
-Endpoint ini digunakan untuk mendapatkan QR code yang digunakan untuk melakukan pairing device ke API KirimWA.id. Terdapat dua atribut yang dikembalikan yaitu `qr_code` dan `image_url`.
+Endpoint ini digunakan untuk mendapatkan QR code yang digunakan untuk melakukan pairing device ke API PakaiWA.web.id. Terdapat dua atribut yang dikembalikan yaitu `qr_code` dan `image_url`.
 
 Untuk menampilkan gambar QR Code kunjungi link URL yang ada terdapat pada `image_url` kemudian scan QR code tersebut dengan WhatsApp.
 
@@ -625,7 +625,7 @@ Untuk menampilkan gambar QR Code kunjungi link URL yang ada terdapat pada `image
 
 | Parameter | Wajib | Keterangan |
 | --- | --- | --- |
-| `device_id` | Wajib | WhatsApp device yang akan dikoneksikan atau dipairing dengan API KirimWA.id. |
+| `device_id` | Wajib | WhatsApp device yang akan dikoneksikan atau dipairing dengan API PakaiWA.web.id. |
 
 ### Header Parameter
 
@@ -634,7 +634,7 @@ Untuk menampilkan gambar QR Code kunjungi link URL yang ada terdapat pada `image
 | `Authorization: Bearer API_TOKEN` | Wajib | API Token |
 
 <aside class="warning">
-PENTING! Jika Anda sedang membuka WhatsApp Web maka session WhatsApp Web Anda akan terputus setelah WhatsApp dipairing ke API KirimWA.id. Hal ini karena server WhatsApp hanya memperbolehkan satu session WhatsApp Web yang aktif.
+PENTING! Jika Anda sedang membuka WhatsApp Web maka session WhatsApp Web Anda akan terputus setelah WhatsApp dipairing ke API PakaiWA.web.id. Hal ini karena server WhatsApp hanya memperbolehkan satu session WhatsApp Web yang aktif.
 </aside>
 
 # Groups
@@ -642,15 +642,15 @@ PENTING! Jika Anda sedang membuka WhatsApp Web maka session WhatsApp Web Anda ak
 ## GET /groups
 
 ```shell
-curl 'https://api.kirimwa.id/v1/groups?device_id=DEVICE_ID' \
+curl 'https://api.pakaiwa.web.id/v1/groups?device_id=DEVICE_ID' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const deviceId = process.env.DEVICE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/groups');
+  const url = new URL('https://api.pakaiwa.web.id/v1/groups');
   url.searchParams.set('device_id', deviceId);
 
   const reqParams = {
@@ -659,7 +659,7 @@ curl 'https://api.kirimwa.id/v1/groups?device_id=DEVICE_ID' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -671,15 +671,15 @@ curl 'https://api.kirimwa.id/v1/groups?device_id=DEVICE_ID' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query(['device_id' => getenv('DEVICE_ID')]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/groups?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/groups?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -709,7 +709,7 @@ Content-Type: application/json
 }
 ```
 
-> Jika query dilakukan saat koneksi perangkat terputus maka API KirimWA.id akan coba melakukan koneksi ulang ke perangkat. Sehingga hasil yang didapatkan mungkin kosong.
+> Jika query dilakukan saat koneksi perangkat terputus maka API PakaiWA.web.id akan coba melakukan koneksi ulang ke perangkat. Sehingga hasil yang didapatkan mungkin kosong.
 
 ```json
 {
@@ -737,16 +737,16 @@ Endpoint ini digunakan untuk mendapatkan daftar group yang ada.
 ## GET /groups/GROUP_ID
 
 ```shell
-curl 'https://api.kirimwa.id/v1/groups/6281234567890-1628639680?device_id=DEVICE_ID' \
+curl 'https://api.pakaiwa.web.id/v1/groups/6281234567890-1628639680?device_id=DEVICE_ID' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const deviceId = process.env.DEVICE_ID;
   const groupId = process.env.GROUP_ID;
-  const url = new URL('https://api.kirimwa.id/v1/groups/' + groupId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/groups/' + groupId);
   url.searchParams.set('device_id', deviceId);
 
   const reqParams = {
@@ -755,7 +755,7 @@ curl 'https://api.kirimwa.id/v1/groups/6281234567890-1628639680?device_id=DEVICE
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -767,15 +767,15 @@ curl 'https://api.kirimwa.id/v1/groups/6281234567890-1628639680?device_id=DEVICE
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query(['device_id' => getenv('DEVICE_ID')]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/groups/%s?%s', getenv('GROUP_ID'), $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/groups/%s?%s', getenv('GROUP_ID'), $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -826,11 +826,11 @@ Endpoint ini digunakan untuk mendapatkan daftar anggota dan metadata pada sebuah
 
 # Messages
 
-Saat ini API KirimWA.id mendukung pengiriman pesan teks dan gambar. Pengiriman pesan pada API KirimWA.id bersifat **asynchronous**. Artinya pesan yang dikirim akan masuk ke queue (antrian) server API KirimWA.id. Proses ini sangat cepat biasanya hanya memerlukan waktu beberapa detik untuk queue diproses.
+Saat ini API PakaiWA.web.id mendukung pengiriman pesan teks dan gambar. Pengiriman pesan pada API PakaiWA.web.id bersifat **asynchronous**. Artinya pesan yang dikirim akan masuk ke queue (antrian) server API PakaiWA.web.id. Proses ini sangat cepat biasanya hanya memerlukan waktu beberapa detik untuk queue diproses.
 
-API KirimWA.id mendukung pengiriman pesan ke nomor WhatsApp individu atau sebuah grup WhatsApp.
+API PakaiWA.web.id mendukung pengiriman pesan ke nomor WhatsApp individu atau sebuah grup WhatsApp.
 
-Selain itu API KirimWA.id juga dapat mengirimkan pesan secara terjadwal. Dimana pesan akan dikirim sesuai dengan tanggal dan waktu yang ditentukan.
+Selain itu API PakaiWA.web.id juga dapat mengirimkan pesan secara terjadwal. Dimana pesan akan dikirim sesuai dengan tanggal dan waktu yang ditentukan.
 
 ## Kirim Pesan ke Grup
 
@@ -868,7 +868,7 @@ Ini adalah contoh payload untuk list message.
 `{
   "title": "Menu Depot ABC",
   "description": "Sedia berbagai makanan dan minuman khas Indonesia",
-  "footer": "visit https://developer.kirimwa.id",
+  "footer": "visit https://developer.pakaiwa.web.id",
   "label_menu": "Menu",
   "list": [
     {
@@ -932,7 +932,7 @@ Ini adalah contoh payload dari reply button.
 
 `{
   "description": "Apa warna favorit kamu?",
-  "footer": "Visit https://developer.kirimwa.id",
+  "footer": "Visit https://developer.pakaiwa.web.id",
   "buttons": [
     { "id": "merah", "label": "Merah" },
     { "id": "hijau", "label": "Hijau" },
@@ -952,13 +952,13 @@ Ini adalah contoh payload dari reply button.
 ## POST /messages
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
 {
   "phone_number": "6281234567890",
-  "message": "Halo ini adalah pesan dari api.kirimwa.id",
+  "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
   "device_id": "iphone-x-pro",
   "message_type": "text"
 }
@@ -966,11 +966,11 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
-    message: 'Halo ini adalah pesan dari api.kirimwa.id',
+    message: 'Halo ini adalah pesan dari api.pakaiwa.web.id',
     phone_number: '6281234567890',
     message_type: 'text',
     device_id: 'iphone-x-pro'
@@ -984,7 +984,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -996,21 +996,21 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
-      'message' => 'Halo ini adalah pesan dari api.kirimwa.id.',
+      'message' => 'Halo ini adalah pesan dari api.pakaiwa.web.id.',
       'phone_number' => '6281234567890',
       'message_type' => 'text',
       'device_id' => 'iphone-x-pro'
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1030,7 +1030,7 @@ Content-Type: application/json
   "status": "pending",
   "message": "Message is pending and waiting to be processed.",
   "meta": {
-    "location": "https://api.kirimwa.id/v1/messages/kwid-426564a5db7940288dc9fddb845"
+    "location": "https://api.pakaiwa.web.id/v1/messages/kwid-426564a5db7940288dc9fddb845"
   }
 }
 ```
@@ -1040,7 +1040,7 @@ Content-Type: application/json
 > Berikut adalah contoh request untuk mengirimkan pesan dalam bentuk gambar.
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -1055,9 +1055,9 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
     message: 'https://rioastamal.net/portfolio/img/rioastamal.jpg',
     phone_number: '6281234567890',
@@ -1074,7 +1074,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1086,11 +1086,11 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
       'message' => 'https://rioastamal.net/portfolio/img/rioastamal.jpg',
@@ -1101,7 +1101,7 @@ try {
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1111,7 +1111,7 @@ try {
 > Berikut adalah contoh mengirim pesan dalam bentuk dokumen. Jenis dokumen bisa berupa file apa saja pdf, docx, xlsx, mp3, mp4, jpg, gif dan lainnya. Caption pada pengiriman `document` digunakan sebagai nama file. Contoh dibawah akan menyimpan file dengan nama `ebook.pdf`.
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -1125,9 +1125,9 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
     message: 'https://rioastamal.net/files/ebook/dasar2-web-programming-1.0.pdf',
     phone_number: '6281234567890',
@@ -1144,7 +1144,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1156,11 +1156,11 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
       'message' => 'https://rioastamal.net/files/ebook/dasar2-web-programming-1.0.pdf',
@@ -1171,7 +1171,7 @@ try {
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1181,13 +1181,13 @@ try {
 > Berikut adalah contoh mengirim pesan ke grup dengan ID `6281234567890-1628639680` dengan tipe pesan `text`.
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
 {
   "phone_number": "6281234567890-1628639680",
-  "message": "Halo semua ini dari api.kirimwa.id",
+  "message": "Halo semua ini dari api.pakaiwa.web.id",
   "device_id": "iphone-x-pro",
   "message_type": "text",
   "is_group_message": true
@@ -1196,11 +1196,11 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const message = {
-    message: 'Halo semua ini dari api.kirimwa.id',
+    message: 'Halo semua ini dari api.pakaiwa.web.id',
     phone_number: '6281234567890-1628639680',
     message_type: 'text',
     device_id: 'iphone-x-pro',
@@ -1215,7 +1215,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1227,14 +1227,14 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
-      'message' => 'Halo semua ini dari api.kirimwa.id',
+      'message' => 'Halo semua ini dari api.pakaiwa.web.id',
       'phone_number' => '6281234567890-1628639680',
       'message_type' => 'text',
       'device_id' => 'iphone-x-pro'
@@ -1242,7 +1242,7 @@ try {
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1256,7 +1256,7 @@ LIST_MESSAGE="$(cat <<EOF
 {
   "title": "Menu Depot ABC",
   "description": "Sedia berbagai makanan dan minuman khas Indonesia",
-  "footer": "visit https://developer.kirimwa.id",
+  "footer": "visit https://developer.pakaiwa.web.id",
   "label_menu": "Menu",
   "list": [
     {
@@ -1302,7 +1302,7 @@ EOF
 )
 "
 
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -1315,13 +1315,13 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const listMessage = {
     title: 'Menu Depot ABC',
     description: 'Sedia berbagai makanan dan minuman khas Indonesia',
-    footer: 'visit https://developer.kirimwa.id',
+    footer: 'visit https://developer.pakaiwa.web.id',
     label_menu: 'Menu',
     list: [
       {
@@ -1378,7 +1378,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1390,12 +1390,12 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $listMessage = [
     "title" => "Menu Depot ABC",
     "description" => "Sedia berbagai makanan dan minuman khas Indonesia",
-    "footer" => "visit https://developer.kirimwa.id",
+    "footer" => "visit https://developer.pakaiwa.web.id",
     "label_menu" => "Menu",
     "list" => [
       [
@@ -1442,7 +1442,7 @@ try {
 
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
       'message' => $listMessage,
@@ -1452,7 +1452,7 @@ try {
     ], JSON_UNESCAPED_SLASHES)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1465,7 +1465,7 @@ try {
 BUTTONS_MESSAGE="$(cat <<EOF
 {
   "description": "Apa warna favorit kamu?",
-  "footer": "Visit https://developer.kirimwa.id",
+  "footer": "Visit https://developer.pakaiwa.web.id",
   "buttons": [
     { "id": "merah", "label": "Merah" },
     { "id": "hijau", "label": "Hijau" },
@@ -1476,7 +1476,7 @@ EOF
 )
 "
 
-curl -X POST 'https://api.kirimwa.id/v1/messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -1489,12 +1489,12 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   const buttonMessage = {
     description: 'Apa warna favorit kamu?',
-    footer: 'visit https://developer.kirimwa.id',
+    footer: 'visit https://developer.pakaiwa.web.id',
     buttons: [
       { id: "merah", label: "Merah" },
       { id: "hijau", label: "Hijau" },
@@ -1517,7 +1517,7 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1529,11 +1529,11 @@ curl -X POST 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $buttonMessage = [
     "description" => "Sedia berbagai makanan dan minuman khas Indonesia",
-    "footer" => "visit https://developer.kirimwa.id",
+    "footer" => "visit https://developer.pakaiwa.web.id",
     "buttons" => [
       [ "id" => "merah", "label" => "Merah" ],
       [ "id" => "hijau", "label" => "Hijau" ],
@@ -1543,7 +1543,7 @@ try {
 
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/messages',
     'method' => 'POST',
     'payload' => json_encode([
       'message' => $buttonMessage,
@@ -1553,7 +1553,7 @@ try {
     ], JSON_UNESCAPED_SLASHES)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1595,14 +1595,14 @@ Body dalam bentuk JSON.
 ## GET /messages
 
 ```shell
-curl 'https://api.kirimwa.id/v1/messages' \
+curl 'https://api.pakaiwa.web.id/v1/messages' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   // Do some filter
   // --------------
   url.searchParams.set('status', 'success'); // value: success | fail
@@ -1615,7 +1615,7 @@ curl 'https://api.kirimwa.id/v1/messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1627,7 +1627,7 @@ curl 'https://api.kirimwa.id/v1/messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
     $query = http_build_query([
       'status' => 'success',
@@ -1636,10 +1636,10 @@ try {
     ]);
     $reqParams = [
       'token' => getenv('API_TOKEN'),
-      'url' => sprintf('https://api.kirimwa.id/v1/messages?%s', $query)
+      'url' => sprintf('https://api.pakaiwa.web.id/v1/messages?%s', $query)
     ];
 
-    $response = apiKirimWaRequest($reqParams);
+    $response = apiPakaiWaRequest($reqParams);
     echo $response['body'];
   } catch (Exception $e) {
     print_r($e);
@@ -1662,7 +1662,7 @@ Content-Type: application/json
       "status": "success",
       "created_at": "2021-07-10T00:18:30.614Z",
       "payload": {
-        "message": "Halo ini adalah pesan dari api.kirimwa.id",
+        "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
         "phone_number": "6281234567890",
         "device_id": "iphone-x-pro",
         "message_type": "text",
@@ -1676,7 +1676,7 @@ Content-Type: application/json
       "status": "success",
       "created_at": "2021-07-10T00:16:10.373Z",
       "payload": {
-        "message": "Halo ini adalah pesan dari api.kirimwa.id",
+        "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
         "phone_number": "6281234567890",
         "device_id": "asus-zenfone-1",
         "message_type": "text",
@@ -1694,14 +1694,14 @@ Content-Type: application/json
 > Untuk merequest pesan pada halaman berikutnya dapat digunakan nilai dari parameter `last_key` sebagai input untuk parameter `start_key`.
 
 ```shell
-curl 'https://api.kirimwa.id/v1/messages?start_key=kwid-426564a5db7940288dc9fddb812' \
+curl 'https://api.pakaiwa.web.id/v1/messages?start_key=kwid-426564a5db7940288dc9fddb812' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages');
   // Do some filter
   // --------------
   url.searchParams.set('status', 'success'); // value: success | fail
@@ -1713,7 +1713,7 @@ curl 'https://api.kirimwa.id/v1/messages?start_key=kwid-426564a5db7940288dc9fddb
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1725,7 +1725,7 @@ curl 'https://api.kirimwa.id/v1/messages?start_key=kwid-426564a5db7940288dc9fddb
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query([
     'status' => 'success',
@@ -1733,10 +1733,10 @@ try {
   ]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/messages?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/messages?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1762,15 +1762,15 @@ Endpoint ini digunakan untuk mendapatkan semua pesan yang dikirim dengan menggun
 ## GET /messages/MESSAGE_ID
 
 ```shell
-curl 'https://api.kirimwa.id/v1/messages/kwid-426564a5db7940288dc9fddb812' \
+curl 'https://api.pakaiwa.web.id/v1/messages/kwid-426564a5db7940288dc9fddb812' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const messageId = process.env.MESSAGE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/messages/' + messageId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/messages/' + messageId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -1778,7 +1778,7 @@ curl 'https://api.kirimwa.id/v1/messages/kwid-426564a5db7940288dc9fddb812' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1790,14 +1790,14 @@ curl 'https://api.kirimwa.id/v1/messages/kwid-426564a5db7940288dc9fddb812' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/messages/%s', getenv('MESSAGE_ID'))
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/messages/%s', getenv('MESSAGE_ID'))
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1818,7 +1818,7 @@ Content-Type: application/json
   "status": "success",
   "created_at": "2021-07-10T00:16:10.373Z",
   "payload": {
-    "message": "Halo ini adalah pesan dari api.kirimwa.id",
+    "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
     "phone_number": "6281234567890",
     "device_id": "asus-zenfone-1",
     "message_type": "text",
@@ -1838,20 +1838,20 @@ Endpoint ini digunakan untuk mendapatkan informasi sebuah message berdasarkan ME
 
 ## Incoming Messages
 
-Ketika ada pesan baru masuk di WhatsApp maka API KirimWA.id otomatis akan mengirimkan payload ke webhook yang telah Anda ditentukan seperti dijelaskan pada [Webhook Incoming Message](#webhook-incoming-message). Setiap pesan yang masuk akan disimpan dan dapat dilihat menggunakan API GET /incoming-messages berikut.
+Ketika ada pesan baru masuk di WhatsApp maka API PakaiWA.web.id otomatis akan mengirimkan payload ke webhook yang telah Anda ditentukan seperti dijelaskan pada [Webhook Incoming Message](#webhook-incoming-message). Setiap pesan yang masuk akan disimpan dan dapat dilihat menggunakan API GET /incoming-messages berikut.
 
 ## GET /incoming-messages
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/incoming-messages?device_id=DEVICE_ID' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/incoming-messages?device_id=DEVICE_ID' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const deviceId = process.env.DEVICE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/incoming-messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/incoming-messages');
   // Do some filter
   // --------------
   url.searchParams.set('device_id', deviceId);
@@ -1862,7 +1862,7 @@ curl -X POST 'https://api.kirimwa.id/v1/incoming-messages?device_id=DEVICE_ID' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -1874,17 +1874,17 @@ curl -X POST 'https://api.kirimwa.id/v1/incoming-messages?device_id=DEVICE_ID' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query([
     'device_id' => getenv('DEVICE_ID')
   ]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/incoming-messages?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/incoming-messages?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -1906,7 +1906,7 @@ Content-Type: application/json
       "device_id": "iphone-x-pro",
       "message_type": "text",
       "timestamp": 1631369848,
-      "text": "Hello incoming message from api.kirimwa.id",
+      "text": "Hello incoming message from api.pakaiwa.web.id",
       "group_id": "6281234567890-1628639662",
       "is_group_message": true,
       "sender": "6281234567891",
@@ -1943,7 +1943,7 @@ Content-Type: application/json
       "device_id": "iphone-x-pro",
       "message_type": "text",
       "timestamp": 1631369848,
-      "text": "Hello from api.kirimwa.id",
+      "text": "Hello from api.pakaiwa.web.id",
       "group_id": null,
       "is_group_message": false,
       "sender": "6281234567890",
@@ -2004,26 +2004,26 @@ Batch messages adalah proses mengirim pesan WhatsApp ke banyak penerima sekaligu
 Default jumlah pesan yang dapat dikirim dalam satu waktu adalah 50 pesan dalam satu kali batch request. Jumlah pesan yang dikirim pada setiap batch akan mengungari quota pesan hari ini. Misal sisa quota pesan hari ini adalah 10 pesan sedangkan jumlah pesan pada batch yang dikirim adalah 15 maka request akan ditolak.
 
 <aside class="warning">
-PENTING! API KirimWA.id akan mengirim pesan batch secepat mungkin, namun ini berimplikasi akun WhatsApp Anda rawan diblokir karena melakukan pengiriman terlalu cepat. Disarankan untuk memberikan jeda antar pesan pada batch menggunakan fitur pesan terjadwal yaitu dengan memberikan jeda beberapa detik antar pesan pada nilai `send_at`.
+PENTING! API PakaiWA.web.id akan mengirim pesan batch secepat mungkin, namun ini berimplikasi akun WhatsApp Anda rawan diblokir karena melakukan pengiriman terlalu cepat. Disarankan untuk memberikan jeda antar pesan pada batch menggunakan fitur pesan terjadwal yaitu dengan memberikan jeda beberapa detik antar pesan pada nilai `send_at`.
 </aside>
 
 ## POST /batch-messages
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/batch-messages' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/batch-messages' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
 {
   "messages": [
     {
-      "message": "Hello from api.kirimwa.id - #1",
+      "message": "Hello from api.pakaiwa.web.id - #1",
       "phone_number": "6281234567890",
       "message_type": "text"
     },
     {
       "message": "https://rioastamal.net/portfolio/img/rioastamal.jpg",
-      "caption": "Hello from api.kirimwa.id - #2",
+      "caption": "Hello from api.pakaiwa.web.id - #2",
       "phone_number": "6281234567890-1628639662",
       "is_group_message": true,
       "message_type": "image",
@@ -2036,20 +2036,20 @@ curl -X POST 'https://api.kirimwa.id/v1/batch-messages' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/batch-messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/batch-messages');
   const batchMessage = {
     messages: [
       {
-        message: 'Hello from api.kirimwa.id - #1',
+        message: 'Hello from api.pakaiwa.web.id - #1',
         phone_number: '6281234567890',
         message_type: 'text'
       },
       {
         // Scheduled image message
         message: 'https://rioastamal.net/portfolio/img/rioastamal.jpg?build=202001140325',
-        caption: 'Hello from api.kirimwa.id - #2',
+        caption: 'Hello from api.pakaiwa.web.id - #2',
         phone_number: '6281234567890-1628639662',
         is_group_message: true,
         message_type: 'image',
@@ -2067,7 +2067,7 @@ curl -X POST 'https://api.kirimwa.id/v1/batch-messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2079,23 +2079,23 @@ curl -X POST 'https://api.kirimwa.id/v1/batch-messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/batch-messages',
+    'url' => 'https://api.pakaiwa.web.id/v1/batch-messages',
     'method' => 'POST',
     'payload' => json_encode([
       'messages' => [
         [
-          'message' => 'Hello from api.kirimwa.id - #1',
+          'message' => 'Hello from api.pakaiwa.web.id - #1',
           'phone_number' => '6281234567890',
           'message_type' => 'text'
         ],
         [
           // Scheduled image message
           'message' => 'https://rioastamal.net/portfolio/img/rioastamal.jpg?build=202001140325',
-          'caption' => 'Hello from api.kirimwa.id - #2',
+          'caption' => 'Hello from api.pakaiwa.web.id - #2',
           'phone_number' => '6281234567890-1628639662',
           'is_group_message' => true,
           'message_type' => 'image',
@@ -2106,7 +2106,7 @@ try {
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2126,7 +2126,7 @@ Content-Type: application/json
   "message": "Messages are being processed.",
   "meta": {
     "number_of_messages": 2,
-    "location": "https://api.kirimwa.id/v1/batch-messages/720ef393-0ba1-4dd1-9543-b9b03c35c247"
+    "location": "https://api.pakaiwa.web.id/v1/batch-messages/720ef393-0ba1-4dd1-9543-b9b03c35c247"
   }
 }
 ```
@@ -2152,14 +2152,14 @@ Body dalam bentuk JSON.
 ## GET /batch-messages
 
 ```shell
-curl 'https://api.kirimwa.id/v1/batch-messages' \
+curl 'https://api.pakaiwa.web.id/v1/batch-messages' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/batch-messages');
+  const url = new URL('https://api.pakaiwa.web.id/v1/batch-messages');
   // Do some filter
   // --------------
   url.searchParams.set('device_id', 'iphone-x-pro');
@@ -2170,7 +2170,7 @@ curl 'https://api.kirimwa.id/v1/batch-messages' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2182,17 +2182,17 @@ curl 'https://api.kirimwa.id/v1/batch-messages' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query([
     'device_id' => 'iphone-x-pro'
   ]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/batch-messages?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/batch-messages?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2219,7 +2219,7 @@ Content-Type: application/json
           {
             "value": {
               "meta": {
-                "location": "https://api.kirimwa.id/v1/messages/kwid-9d643c1a6cb64eeea6aaec542f9"
+                "location": "https://api.pakaiwa.web.id/v1/messages/kwid-9d643c1a6cb64eeea6aaec542f9"
               },
               "id": "kwid-9d643c1a6cb64eeea6aaec542f9"
             },
@@ -2256,7 +2256,7 @@ Content-Type: application/json
           {
             "value": {
               "meta": {
-                "location": "https://api.kirimwa.id/v1/messages/kwid-2596f2e699154404aa41d078e34"
+                "location": "https://api.pakaiwa.web.id/v1/messages/kwid-2596f2e699154404aa41d078e34"
               },
               "id": "kwid-2596f2e699154404aa41d078e34"
             },
@@ -2270,7 +2270,7 @@ Content-Type: application/json
           {
             "value": {
               "meta": {
-                "location": "https://api.kirimwa.id/v1/messages/kwid-43c15386182c4175908b2f91738"
+                "location": "https://api.pakaiwa.web.id/v1/messages/kwid-43c15386182c4175908b2f91738"
               },
               "id": "kwid-43c15386182c4175908b2f91738"
             },
@@ -2312,15 +2312,15 @@ Endpoint ini digunakan untuk melihat semua pesan batch yang telah dikirim. Diman
 ## GET /batch-messages/BATCH_ID
 
 ```shell
-curl 'https://api.kirimwa.id/v1/batch-messages/dae788e2-4227-45ab-8063-0f8c492341a5' \
+curl 'https://api.pakaiwa.web.id/v1/batch-messages/dae788e2-4227-45ab-8063-0f8c492341a5' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const messageId = process.env.MESSAGE_ID;
-  const url = new URL('https://api.kirimwa.id/v1/batch-messages/' + messageId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/batch-messages/' + messageId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -2328,7 +2328,7 @@ curl 'https://api.kirimwa.id/v1/batch-messages/dae788e2-4227-45ab-8063-0f8c49234
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2340,14 +2340,14 @@ curl 'https://api.kirimwa.id/v1/batch-messages/dae788e2-4227-45ab-8063-0f8c49234
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/batch-messages/%s', getenv('MESSAGE_ID'))
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/batch-messages/%s', getenv('MESSAGE_ID'))
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2372,7 +2372,7 @@ Content-Type: application/json
       {
         "value": {
           "meta": {
-            "location": "https://api.kirimwa.id/v1/messages/kwid-9d643c1a6cb64eeea6aaec542f9"
+            "location": "https://api.pakaiwa.web.id/v1/messages/kwid-9d643c1a6cb64eeea6aaec542f9"
           },
           "id": "kwid-9d643c1a6cb64eeea6aaec542f9"
         },
@@ -2417,19 +2417,19 @@ Penjelasan respon dari endpoint ini adalah sebagai berikut.
 
 # Webhooks
 
-Webhooks digunakan agar aplikasi Anda dapat memperoleh informasi status dari API KirimWA.id. Saat ini API KirimWA.id akan mengirimkan webhook pada kondisi berikut:
+Webhooks digunakan agar aplikasi Anda dapat memperoleh informasi status dari API PakaiWA.web.id. Saat ini API PakaiWA.web.id akan mengirimkan webhook pada kondisi berikut:
 
 * Ketika sebuah pesan selesai diproses (sukses atau gagal). Hasil dari aksi pada endpoint [POST /messages](#post-messages).
 * Ketika sebuah pesan masuk (incoming message).
 * Ketika ketika status perangkat berubah (disconnected atau connected).
 
-Anda hanya perlu menyediakan satu Webhook URL. API KirimWA.id membedakan setiap aksi pada webhook dengan argumen tertentu yang dibahas pada bagian berikutnya.
+Anda hanya perlu menyediakan satu Webhook URL. API PakaiWA.web.id membedakan setiap aksi pada webhook dengan argumen tertentu yang dibahas pada bagian berikutnya.
 
 ## Webhook Message Response
 
-Webhook ini akan dipanggil ketika sebuah pesan selesai diproses baik itu `success` atau `fail`. Ketika endpoint [POST /messages](#post-messages) dipanggil maka webhook ini akan dijalankan oleh API KirimWA.id setelah proses selesai. Atribut yang mengindikasikan tipe webhook ini adalah atribut `webhook_type` dengan nilai `send_message_response`.
+Webhook ini akan dipanggil ketika sebuah pesan selesai diproses baik itu `success` atau `fail`. Ketika endpoint [POST /messages](#post-messages) dipanggil maka webhook ini akan dijalankan oleh API PakaiWA.web.id setelah proses selesai. Atribut yang mengindikasikan tipe webhook ini adalah atribut `webhook_type` dengan nilai `send_message_response`.
 
-API KirimWA.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API KirimWA.id ketika memanggil webhook URL ini adalah sebagai berikut.
+API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API PakaiWA.web.id ketika memanggil webhook URL ini adalah sebagai berikut.
 
 `{
   id: 'kwid-426564a5db7940288dc9fddb812',
@@ -2437,7 +2437,7 @@ API KirimWA.id akan melakukan `POST` request ke URL webhook yang telah didaftark
   status: 'success',
   message: 'Message has been sent.',
   payload: {
-    message: 'Halo ini adalah pesan dari api.kirimwa.id',
+    message: 'Halo ini adalah pesan dari api.pakaiwa.web.id',
     phone_number: '6281234567890',
     device_id: 'asus-zenfone-1',
     message_type: 'text',
@@ -2463,7 +2463,7 @@ Penjelasan dari atribut Webhook Message Response.
 
 Webhook ini akan dipanggil ketika sebuah pesan baru masuk ke WhatsApp. Saat ini webhook pesan masuk hanya mendukung pesan berbentuk teks. Atribut yang mengindikasikan tipe webhook ini adalah atribut `webhook_type` dengan nilai `incoming_message`.
 
-API KirimWA.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API KirimWA.id berupa JSON String. Ini adalah struktur JSON yang dikirimkan pada webhook pesan masuk.
+API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API PakaiWA.web.id berupa JSON String. Ini adalah struktur JSON yang dikirimkan pada webhook pesan masuk.
 
 `{
   "id": "kwid-2605630cf636463da5ce2f4110a",
@@ -2474,7 +2474,7 @@ API KirimWA.id akan melakukan `POST` request ke URL webhook yang telah didaftark
     "sender": "6281234567890",
     "from_me": false,
     "message_type": "text",
-    "text": "Halo ini adalah pesan dari api.kirimwa.id",
+    "text": "Halo ini adalah pesan dari api.pakaiwa.web.id",
     "caption": null,
     "is_group_message": false,
     "group_id": null,
@@ -2514,7 +2514,7 @@ Penjelasan dari atribut Webhook Pesan Masuk.
 | --- | --- |
 | id | ID dari message yang diterima. |
 | webhook_type | Tipe dari webhook yaitu `incoming_message`. |
-| payload | Adalah payload data dari pesan masuk yang diterima oleh API KirimWA.id. |
+| payload | Adalah payload data dari pesan masuk yang diterima oleh API PakaiWA.web.id. |
 | payload.id | ID dari pesan yang diterima. |
 | payload.sender | Nomor WhatsApp pengirim. |
 | payload.message_type | Tipe dari pesan. Contoh: `text`, `image`, `document`, `video`, `contact`, `location`, ~`list_response`~, ~`buttons_response`~. |
@@ -2539,9 +2539,9 @@ Dalam satu kasus Anda mungkin tidak ingin menerima webhook dari setiap nomor. An
 
 ### Process Message with Media
 
-Selain `allowed_senders` Anda juga dapat memberitahu API KirimWA.id untuk memproses pesan media yang masuk. Saat membuat webhook gunakan atribut `process_message_with_media` dengan nilai `true` untuk mengaktifkannya.
+Selain `allowed_senders` Anda juga dapat memberitahu API PakaiWA.web.id untuk memproses pesan media yang masuk. Saat membuat webhook gunakan atribut `process_message_with_media` dengan nilai `true` untuk mengaktifkannya.
 
-Ketika ada pesan media dengan tipe `image`, `document`, `audio` dan `video` masuk maka API KirimWA.id akan memberikan URL dari media tersebut dalam metadata incoming webhook sehingga dapat Anda proses lebih lanjut. URL dari media ada pada metadata `payload.metadata.media_url` seperti dicontohkan di bawah.
+Ketika ada pesan media dengan tipe `image`, `document`, `audio` dan `video` masuk maka API PakaiWA.web.id akan memberikan URL dari media tersebut dalam metadata incoming webhook sehingga dapat Anda proses lebih lanjut. URL dari media ada pada metadata `payload.metadata.media_url` seperti dicontohkan di bawah.
 
 `{
   "id": "kwid-2605630cf636463da5ce2f4110b",
@@ -2572,7 +2572,7 @@ Ketika ada pesan media dengan tipe `image`, `document`, `audio` dan `video` masu
       "seconds": 0,
       "size": 41,
       "mime_type": "plain/text",
-      "media_url": "https://api-kirimwa-media.s3.ap-southeast-1.amazonaws.com/6281234567890%40s.whatsapp.net/6281234567890-1628639662%40g.us/2022/04/02/0C6BEB7964564FB300062E631FA6E538.jpeg",
+      "media_url": "https://api-pakaiwa-media.s3.ap-southeast-1.amazonaws.com/6281234567890%40s.whatsapp.net/6281234567890-1628639662%40g.us/2022/04/02/0C6BEB7964564FB300062E631FA6E538.jpeg",
       "dimension": {
         "height": 0,
         "width": 0
@@ -2584,14 +2584,14 @@ Ketika ada pesan media dengan tipe `image`, `document`, `audio` dan `video` masu
 }`
 
 <aside class="notice">
-Saat ini quota maksimal total incoming media yang diproses dalam satu bulan adalah **100MB**. Jika sudah melebihi quota tersebut maka media tidak diproses tetapi webhook tetap dikirimkan. Sehingga Anda tidak dapat mengambil nilai dari `payload.meta.media_url`. Media tersebut otomatis akan dihapus dalam 7 hari server API KirimWA.id.
+Saat ini quota maksimal total incoming media yang diproses dalam satu bulan adalah **100MB**. Jika sudah melebihi quota tersebut maka media tidak diproses tetapi webhook tetap dikirimkan. Sehingga Anda tidak dapat mengambil nilai dari `payload.meta.media_url`. Media tersebut otomatis akan dihapus dalam 7 hari server API PakaiWA.web.id.
 </aside>
 
 ## Webhook Device Status
 
 Webhook ini akan dipanggil ketika status dari perangkat berubah misal dari `connected` ke `disconnected` atau sebaliknya. Atribut yang mengindikasikan tipe webhook ini adalah atribut `webhook_type` dengan nilai `device_status_changed`.
 
-API KirimWA.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API KirimWA.id berupa JSON String. Ini adalah struktur JSON yang dikirimkan pada webhook perubahan status perangkat.
+API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaftarkan. Data yang dikirimkan oleh API PakaiWA.web.id berupa JSON String. Ini adalah struktur JSON yang dikirimkan pada webhook perubahan status perangkat.
 
 `{
   "webhook_type": "device_status_changed",
@@ -2614,13 +2614,13 @@ Penjelasan dari atribut webhook perubahan status perangkat.
 | server_time | Waktu dari server ketika pengiriman dilakukan. |
 
 <aside class="notice">
-Ketika Anda tidak menambahkan webhook URL maka tidak ada proses pengiriman event yang dilakukan oleh API KirimWA.id.
+Ketika Anda tidak menambahkan webhook URL maka tidak ada proses pengiriman event yang dilakukan oleh API PakaiWA.web.id.
 </aside>
 
 ## POST /webhooks
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/webhooks' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -2630,9 +2630,9 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/webhooks');
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhooks');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -2644,7 +2644,7 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2656,18 +2656,18 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/webhooks',
+    'url' => 'https://api.pakaiwa.web.id/v1/webhooks',
     'method' => 'POST',
     'payload' => json_encode([
       'webhook_url' => 'https://YOUR_DOMAIN/my/webhook'
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2694,15 +2694,15 @@ Content-Type: application/json
   },
   "created_at": "2021-06-20T17:17:06.333Z",
   "meta": {
-    "location": "https://api.kirimwa.id/v1/webhooks"
+    "location": "https://api.pakaiwa.web.id/v1/webhooks"
   }
 }
 ```
 
-> Perintah berikut akan menambahkan webhook dan API KirimWA.id hanya akan mengirimkan pesan webhook ketika pengirim dari invdividu dengan nomor `621234567890` dan dari Group ID `621234567890-1628639662`.
+> Perintah berikut akan menambahkan webhook dan API PakaiWA.web.id hanya akan mengirimkan pesan webhook ketika pengirim dari invdividu dengan nomor `621234567890` dan dari Group ID `621234567890-1628639662`.
 
 ```shell
-curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
+curl -X POST 'https://api.pakaiwa.web.id/v1/webhooks' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '
@@ -2713,9 +2713,9 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/webhooks');
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhooks');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -2728,7 +2728,7 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2740,11 +2740,11 @@ curl -X POST 'https://api.kirimwa.id/v1/webhooks' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/webhooks',
+    'url' => 'https://api.pakaiwa.web.id/v1/webhooks',
     'method' => 'POST',
     'payload' => json_encode([
       'webhook_url' => 'https://YOUR_DOMAIN/my/webhook',
@@ -2752,7 +2752,7 @@ try {
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2780,12 +2780,12 @@ Content-Type: application/json
   },
   "created_at": "2021-06-20T17:17:06.333Z",
   "meta": {
-    "location": "https://api.kirimwa.id/v1/webhooks"
+    "location": "https://api.pakaiwa.web.id/v1/webhooks"
   }
 }
 ```
 
-Endpoint ini digunakan untuk menambahkan webhook yang akan dipanggil oleh API KirimWA.id. Salah satu contohnya adalah Webhook Message Response diatas, API KirimWA.id akan memanggil URL yang dimasukkan pada endpoint ini.
+Endpoint ini digunakan untuk menambahkan webhook yang akan dipanggil oleh API PakaiWA.web.id. Salah satu contohnya adalah Webhook Message Response diatas, API PakaiWA.web.id akan memanggil URL yang dimasukkan pada endpoint ini.
 
 Untuk melakukan update webhook URL maka Anda dapat memanggil endpoint ini dengan parameter yang sama. Setiap pemanggilan
 akan menimpa nilai yang lama.
@@ -2803,7 +2803,7 @@ Body dalam bentuk JSON.
 
 | Parameter | Wajib | Keterangan |
 | --- | --- | --- |
-| `webhook_url` | Wajib | Alamat webhook URL yang akan dipanggil untuk menerima even dari API KirimWA.id |
+| `webhook_url` | Wajib | Alamat webhook URL yang akan dipanggil untuk menerima even dari API PakaiWA.web.id |
 | `process_message_with_media` | Opsional | Apakah pesan berbentuk media (image, document, audio, video) akan dikirim ke webhook. Nilai `true` untuk diproses dan `false` jika tidak ingin diproses. Default adalah `false`. |
 | `allowed_senders` | Opsional | Daftar nomor pengirim yang pesannya akan dikirimkan ke webhook. Dapat berupa nomor invididu seperti `62123457890` atau Group ID. Gunakan koma untuk lebih dari satu nomor contoh `621234567890,62987654321`. Default `*` yang berarti webhook akan dikirim ketika ada pesan masuk dari siapa saja (individu atau group). |
 
@@ -2814,14 +2814,14 @@ Jika Webhook URL yang Anda masukkan memerlukan HTTP Basic Authentication maka gu
 ## GET /webhooks
 
 ```shell
-curl 'https://api.kirimwa.id/v1/webhooks' \
+curl 'https://api.pakaiwa.web.id/v1/webhooks' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/webhooks');
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhooks');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -2829,7 +2829,7 @@ curl 'https://api.kirimwa.id/v1/webhooks' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2841,14 +2841,14 @@ curl 'https://api.kirimwa.id/v1/webhooks' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/webhooks'
+    'url' => 'https://api.pakaiwa.web.id/v1/webhooks'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2875,21 +2875,21 @@ Content-Type: application/json
 }
 ```
 
-Endpoint ini digunakan untuk mendapatkan data webhook URL yang telah ditambahkan. Saat ini API KirimWA.id
+Endpoint ini digunakan untuk mendapatkan data webhook URL yang telah ditambahkan. Saat ini API PakaiWA.web.id
 hanya mendukung penggunaan satu webhook URL.
 
 ## DELETE /webhooks/WEBHOOK_ID
 
 ```shell
-curl -X DELETE 'https://api.kirimwa.id/v1/webhooks/whu-YOU@EMAIL_ADDR' \
+curl -X DELETE 'https://api.pakaiwa.web.id/v1/webhooks/whu-YOU@EMAIL_ADDR' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const webhookId = process.env.WEBHOOK_ID;
-  const url = new URL('https://api.kirimwa.id/v1/webhooks/' + webhookId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhooks/' + webhookId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -2898,7 +2898,7 @@ curl -X DELETE 'https://api.kirimwa.id/v1/webhooks/whu-YOU@EMAIL_ADDR' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2910,15 +2910,15 @@ curl -X DELETE 'https://api.kirimwa.id/v1/webhooks/whu-YOU@EMAIL_ADDR' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/webhooks/%s', urlencode(getenv('WEBHOOK_ID'))),
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/webhooks/%s', urlencode(getenv('WEBHOOK_ID'))),
     'method' => 'DELETE'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -2931,7 +2931,7 @@ try {
 HTTP/1.1 204 No Concent
 ```
 
-Ednpoint ini digunakan untuk menghapus webhook yang telah didaftarkan. Setelah dihapus maka API KirimWA.id tidak akan mengirimkan
+Ednpoint ini digunakan untuk menghapus webhook yang telah didaftarkan. Setelah dihapus maka API PakaiWA.web.id tidak akan mengirimkan
 notifikasi status pengeriman pesan ketika tidak ada webhook yang terdaftar.
 
 ### Header Parameter
@@ -2943,14 +2943,14 @@ notifikasi status pengeriman pesan ketika tidak ada webhook yang terdaftar.
 ## GET /webhook-responses
 
 ```shell
-curl 'https://api.kirimwa.id/v1/webhook-responses' \
+curl 'https://api.pakaiwa.web.id/v1/webhook-responses' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/webhook-responses');
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhook-responses');
   // Do some filter
   // --------------
   url.searchParams.set('webhook_type', 'send_message_response');
@@ -2965,7 +2965,7 @@ curl 'https://api.kirimwa.id/v1/webhook-responses' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -2977,7 +2977,7 @@ curl 'https://api.kirimwa.id/v1/webhook-responses' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query([
     'status' => 'success',
@@ -2988,10 +2988,10 @@ try {
   ]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/webhook-responses?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/webhook-responses?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3019,7 +3019,7 @@ Content-Type: application/json
         "host": "YOUR_DOMAIN",
         "content-length": 387,
         "content-type": "application/json",
-        "user-agent": "API KirimWA/1.0"
+        "user-agent": "API PakaiWA/1.0"
       },
       "request_payload": {
         "id": "kwid-426564a5db7940288dc9fddb812",
@@ -3031,7 +3031,7 @@ Content-Type: application/json
         "payload": {
           "phone_number": "6281234567890",
           "message_type": "text",
-          "message": "Halo ini adalah pesan dari api.kirimwa.id",
+          "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
           "device_id": "asus-zenfone-1"
         },
       }
@@ -3047,7 +3047,7 @@ Content-Type: application/json
         "host": "YOUR_DOMAIN",
         "content-length": 356,
         "content-type": "application/json",
-        "user-agent": "API KirimWA/1.0"
+        "user-agent": "API PakaiWA/1.0"
       },
       "request_payload": {
         "id": "kwid-426564a5db7940288dc9fddb845",
@@ -3057,7 +3057,7 @@ Content-Type: application/json
         "message": "Message has been sent.",
         "created_at": "2021-07-10T00:18:30.614Z",
         "payload": {
-          "message": "Halo ini adalah pesan dari api.kirimwa.id",
+          "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
           "phone_number": "6281234567890",
           "device_id": "iphone-x-pro",
           "message_type": "text"
@@ -3074,14 +3074,14 @@ Content-Type: application/json
 > Untuk melihat response yang dikirimkan pada webhook URL pesan masuk gunakan perintah parameter `webhook_type` dengan nilai `incoming_message`.
 
 ```shell
-curl 'https://api.kirimwa.id/v1/webhook-responses?webhook_type=incoming_message' \
+curl 'https://api.pakaiwa.web.id/v1/webhook-responses?webhook_type=incoming_message' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/webhook-responses');
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhook-responses');
   // Do some filter
   // --------------
   url.searchParams.set('webhook_type', 'incoming_message');
@@ -3092,7 +3092,7 @@ curl 'https://api.kirimwa.id/v1/webhook-responses?webhook_type=incoming_message'
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -3104,7 +3104,7 @@ curl 'https://api.kirimwa.id/v1/webhook-responses?webhook_type=incoming_message'
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $query = http_build_query([
     'status' => 'success',
@@ -3115,10 +3115,10 @@ try {
   ]);
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/webhook-responses?%s', $query)
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/webhook-responses?%s', $query)
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3141,7 +3141,7 @@ try {
         "host": "YOUR_DOMAIN",
         "content-length": 605,
         "content-type": "application/json",
-        "user-agent": "API KirimWA/1.0-RC5"
+        "user-agent": "API PakaiWA/1.0-RC5"
       },
       "request_payload": {
         "id": "kwid-398861d75c3e4641b2f0a0e5efa",
@@ -3151,7 +3151,7 @@ try {
         "payload": {
           "id": "kwid-398861d75c3e4641b2f0a0e5efa",
           "sender": "6281234567890",
-          "text": "Halo ini adalah pesan dari api.kirimwa.id",
+          "text": "Halo ini adalah pesan dari api.pakaiwa.web.id",
           "type": "text",
           "from_me": false,
           "caption": null,
@@ -3188,7 +3188,7 @@ try {
 }
 ```
 
-Endpoint ini digunakan untuk mendapatkan respon yang diterima oleh API KirimWA.id ketika memanggil Webhook URL. Ini adalah respon yang dikembalikan oleh server Anda ketika sebuah webhook dipanggil. Attribut yang dapat menjadi perhatian adalah `status` dan `http_response`. Jika nilai dari `status` adalah `success` berarti Webhook berhasil dipanggil dan server Anda mengembalikan `http_response` 2XX. Jika pemanggilan gagal maka `status`  bernilai `fail` dan `http_response` selain HTTP code 2XX.
+Endpoint ini digunakan untuk mendapatkan respon yang diterima oleh API PakaiWA.web.id ketika memanggil Webhook URL. Ini adalah respon yang dikembalikan oleh server Anda ketika sebuah webhook dipanggil. Attribut yang dapat menjadi perhatian adalah `status` dan `http_response`. Jika nilai dari `status` adalah `success` berarti Webhook berhasil dipanggil dan server Anda mengembalikan `http_response` 2XX. Jika pemanggilan gagal maka `status`  bernilai `fail` dan `http_response` selain HTTP code 2XX.
 
 ### Query String Parameter
 
@@ -3209,15 +3209,15 @@ Endpoint ini digunakan untuk mendapatkan respon yang diterima oleh API KirimWA.i
 ## GET /webhook-response/WEBHOOK_RESPONSE_ID
 
 ```shell
-curl 'https://api.kirimwa.id/v1/webhook-responses/fe9833c3-0ee0-4fad-bc93-7ea954d0ee64' \
+curl 'https://api.pakaiwa.web.id/v1/webhook-responses/fe9833c3-0ee0-4fad-bc93-7ea954d0ee64' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
   const responseId = 'fe9833c3-0ee0-4fad-bc93-7ea954d0ee64';
-  const url = new URL('https://api.kirimwa.id/v1/webhook-responses/' + responseId);
+  const url = new URL('https://api.pakaiwa.web.id/v1/webhook-responses/' + responseId);
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -3225,7 +3225,7 @@ curl 'https://api.kirimwa.id/v1/webhook-responses/fe9833c3-0ee0-4fad-bc93-7ea954
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -3237,14 +3237,14 @@ curl 'https://api.kirimwa.id/v1/webhook-responses/fe9833c3-0ee0-4fad-bc93-7ea954
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => sprintf('https://api.kirimwa.id/v1/webhook-responses/%s', getenv('WEBHOOK_RESPONSE_ID'))
+    'url' => sprintf('https://api.pakaiwa.web.id/v1/webhook-responses/%s', getenv('WEBHOOK_RESPONSE_ID'))
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3270,7 +3270,7 @@ Content-Type: application/json
     "host": "YOUR_DOMAIN",
     "content-length": 356,
     "content-type": "application/json",
-    "user-agent": "API KirimWA/1.0"
+    "user-agent": "API PakaiWA/1.0"
   },
   "request_payload": {
     "id": "kwid-426564a5db7940288dc9fddb845",
@@ -3280,7 +3280,7 @@ Content-Type: application/json
     "message": "Message has been sent.",
     "created_at": "2021-07-10T00:18:30.614Z",
     "payload": {
-      "message": "Halo ini adalah pesan dari api.kirimwa.id",
+      "message": "Halo ini adalah pesan dari api.pakaiwa.web.id",
       "phone_number": "6281234567890",
       "device_id": "iphone-x-pro",
       "message_type": "text"
@@ -3289,7 +3289,7 @@ Content-Type: application/json
 }
 ```
 
-Endpoint ini digunakan untuk mendapatkan sebuah respon webhook yang dikirimkan API KirimWA.id ke server Anda.
+Endpoint ini digunakan untuk mendapatkan sebuah respon webhook yang dikirimkan API PakaiWA.web.id ke server Anda.
 
 ### Header Parameter
 
@@ -3299,21 +3299,21 @@ Endpoint ini digunakan untuk mendapatkan sebuah respon webhook yang dikirimkan A
 
 # Quotas
 
-Saat ini API KirimWA.id memiliki beberapa tingkatan akun: Free, Pro10k, Pro50k dan Enterprise. Setiap akun memiliki quota berbeda-beda. Untuk lebih jelasnya silahkan merujuk pada halaman GitHub discussion berikut:
+Saat ini API PakaiWA.web.id memiliki beberapa tingkatan akun: Free, Pro10k, Pro50k dan Enterprise. Setiap akun memiliki quota berbeda-beda. Untuk lebih jelasnya silahkan merujuk pada halaman GitHub discussion berikut:
 
-[https://github.com/kirimwa-id/forum/discussions/166](https://github.com/kirimwa-id/forum/discussions/166)
+[https://github.com/pakaiwa-id/forum/discussions/166](https://github.com/pakaiwa-id/forum/discussions/166)
 
 ## GET /quotas
 
 ```shell
-curl 'https://api.kirimwa.id/v1/quotas' \
+curl 'https://api.pakaiwa.web.id/v1/quotas' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/quotas');
+  const url = new URL('https://api.pakaiwa.web.id/v1/quotas');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -3321,7 +3321,7 @@ curl 'https://api.kirimwa.id/v1/quotas' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -3333,14 +3333,14 @@ curl 'https://api.kirimwa.id/v1/quotas' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/quotas'
+    'url' => 'https://api.pakaiwa.web.id/v1/quotas'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3387,21 +3387,21 @@ Endpoint ini digunakan untuk mengetahui jumlah quota pengiriman untuk akun Anda 
 
 # Reconnect
 
-Terkadang koneksi perangkat terputus sehingga pengiriman atau proses penerimaan pesan masuk di API KirimWA.id terganggu. Proses reconnect dapat membantu memulihkan koneksi tanpa harus melakukan scan ulang QR.
+Terkadang koneksi perangkat terputus sehingga pengiriman atau proses penerimaan pesan masuk di API PakaiWA.web.id terganggu. Proses reconnect dapat membantu memulihkan koneksi tanpa harus melakukan scan ulang QR.
 
 ## POST /reconnect
 
 ```shell
-curl 'https://api.kirimwa.id/v1/reconnect' \
+curl 'https://api.pakaiwa.web.id/v1/reconnect' \
   -H 'Authorization: Bearer API_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '{ "device_id": "iphone-x-pro" }'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1/reconnect');
+  const url = new URL('https://api.pakaiwa.web.id/v1/reconnect');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -3413,7 +3413,7 @@ curl 'https://api.kirimwa.id/v1/reconnect' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest(reqParams);
+    const { body, response } = await apiPakaiWaRequest(reqParams);
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -3425,18 +3425,18 @@ curl 'https://api.kirimwa.id/v1/reconnect' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1/reconnect',
+    'url' => 'https://api.pakaiwa.web.id/v1/reconnect',
     'method' => 'POST',
     'payload' => json_encode([
       'device_id' => 'iphone-x-pro'
     ])
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3454,7 +3454,7 @@ Content-Type: application/json
 {
   "message": "Reconnecting device, please check device status using URL at meta.location.",
   "meta": {
-    "location": "https://api.kirimwa.id/v1/devices/iphone-x-pro"
+    "location": "https://api.pakaiwa.web.id/v1/devices/iphone-x-pro"
   }
 }
 ```
@@ -3463,21 +3463,21 @@ Endpoint ini digunakan untuk melakukan reconnect tanpa perlu scan ulang QR Code.
 
 # Version
 
-Versi dari API KirimWA.id akan diupdate dari waktu ke waktu. Namun update yang dilakukan akan tetap memprioritaskan kompatibilitas dengan versi sebelumnya. Sehingga aplikasi yang dibuat oleh developer tetap dapat berjalan dengan lancar.
+Versi dari API PakaiWA.web.id akan diupdate dari waktu ke waktu. Namun update yang dilakukan akan tetap memprioritaskan kompatibilitas dengan versi sebelumnya. Sehingga aplikasi yang dibuat oleh developer tetap dapat berjalan dengan lancar.
 
 ## GET /
 
-Endpoint ini digunakan untuk mengetahui versi dari API KirimWA.id yang sedang digunakan.
+Endpoint ini digunakan untuk mengetahui versi dari API PakaiWA.web.id yang sedang digunakan.
 
 ```shell
-curl 'https://api.kirimwa.id/v1' \
+curl 'https://api.pakaiwa.web.id/v1' \
   -H 'Authorization: Bearer API_TOKEN'
 ```
 
 ```javascript
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 (async function() {
-  const url = new URL('https://api.kirimwa.id/v1');
+  const url = new URL('https://api.pakaiwa.web.id/v1');
 
   const reqParams = {
     token: process.env.API_TOKEN,
@@ -3485,7 +3485,7 @@ curl 'https://api.kirimwa.id/v1' \
   };
 
   try {
-    const { body, response } = await apiKirimWaRequest({});
+    const { body, response } = await apiPakaiWaRequest({});
     console.log(body);
   } catch (error) {
     console.error('Something went wrong', {
@@ -3497,14 +3497,14 @@ curl 'https://api.kirimwa.id/v1' \
 ```
 
 ```php
-// Lihat apiKirimWaRequest() pada Contoh Integrasi diatas
+// Lihat apiPakaiWaRequest() pada Contoh Integrasi diatas
 try {
   $reqParams = [
     'token' => getenv('API_TOKEN'),
-    'url' => 'https://api.kirimwa.id/v1'
+    'url' => 'https://api.pakaiwa.web.id/v1'
   ];
 
-  $response = apiKirimWaRequest($reqParams);
+  $response = apiPakaiWaRequest($reqParams);
   echo $response['body'];
 } catch (Exception $e) {
   print_r($e);
@@ -3520,7 +3520,7 @@ Content-Type: application/json
 
 ```json
 {
-  "message": "API KirimWA.id - Unofficial WhatsApp API Gateway",
+  "message": "API PakaiWA.web.id - Unofficial WhatsApp API Gateway",
   "version": "1.0-RC2",
   "stability": "Developer-Preview"
 }
@@ -3528,7 +3528,7 @@ Content-Type: application/json
 
 # Error
 
-Pada API KirimWA.id setiap request yang berhasil akan mengembalikan response HTTP code 2XX. Sedangkan jika terjadi error maka HTTP code yang dikembalikan adalah 4XX atau 5XX.
+Pada API PakaiWA.web.id setiap request yang berhasil akan mengembalikan response HTTP code 2XX. Sedangkan jika terjadi error maka HTTP code yang dikembalikan adalah 4XX atau 5XX.
 
 | Error Code | Keterangan |
 | --- | --- |
@@ -3537,4 +3537,4 @@ Pada API KirimWA.id setiap request yang berhasil akan mengembalikan response HTT
 | 403 | Forbidden -- Tidak ada akses untuk URL yang diminta. |
 | 404 | Not Found -- Tidak ada halaman yang dimaksud. |
 | 429 | Too Many Requests -- Jumlah request yang dilakukan melebihi batas yang ditentukan. |
-| 500 | Internal Server Error -- Terjadi kesalahan pada server API KirimWA.id. |
+| 500 | Internal Server Error -- Terjadi kesalahan pada server API PakaiWA.web.id. |
