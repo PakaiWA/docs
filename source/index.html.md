@@ -272,17 +272,17 @@ Endpoint ini untuk menambahkan device baru yang bisa digunakan untuk pairing ke 
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
-| `Content-Type: application/json` | Wajib | Tipe dari request harus `application/json` |
+| Header                            | Wajib | Keterangan                                 |
+| --------------------------------- | ----- | ------------------------------------------ |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token                                  |
+| `Content-Type: application/json`  | Wajib | Tipe dari request harus `application/json` |
 
 ### Body
 
 Body dalam bentuk JSON.
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
+| Parameter   | Wajib | Keterangan                                                   |
+| ----------- | ----- | ------------------------------------------------------------ |
 | `device_id` | Wajib | ID dari device yang ingin ditambahkan. Misal `iphone-x-pro`. |
 
 ## GET /devices
@@ -412,15 +412,15 @@ Endpoint ini untuk melihat semua devices yang sudah dibuat oleh akun Anda. Maksi
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
+| Parameter   | Wajib    | Keterangan                                                               |
+| ----------- | -------- | ------------------------------------------------------------------------ |
 | `start_key` | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /devices/DEVICE_ID
 
@@ -490,9 +490,9 @@ Endpoint ini digunakan untuk mendapatkan informasi pada sebuah device berdasarka
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## DELETE /devices/DEVICE_ID
 
@@ -550,9 +550,9 @@ Endpoint ini digunakan untuk menghapus sebuah device berdasarkan DEVICE_ID. Sete
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 # QR Code
 
@@ -623,15 +623,15 @@ Untuk menampilkan gambar QR Code kunjungi link URL yang ada terdapat pada `image
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
+| Parameter   | Wajib | Keterangan                                                                       |
+| ----------- | ----- | -------------------------------------------------------------------------------- |
 | `device_id` | Wajib | WhatsApp device yang akan dikoneksikan atau dipairing dengan API PakaiWA.web.id. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 <aside class="warning">
 PENTING! Jika Anda sedang membuka WhatsApp Web maka session WhatsApp Web Anda akan terputus setelah WhatsApp dipairing ke API PakaiWA.web.id. Hal ini karena server WhatsApp hanya memperbolehkan satu session WhatsApp Web yang aktif.
@@ -724,15 +724,15 @@ Endpoint ini digunakan untuk mendapatkan daftar group yang ada.
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
+| Parameter   | Wajib | Keterangan                    |
+| ----------- | ----- | ----------------------------- |
 | `device_id` | Wajib | Target device yang digunakan. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /groups/GROUP_ID
 
@@ -814,15 +814,15 @@ Endpoint ini digunakan untuk mendapatkan daftar anggota dan metadata pada sebuah
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
+| Parameter   | Wajib | Keterangan                    |
+| ----------- | ----- | ----------------------------- |
 | `device_id` | Wajib | Target device yang digunakan. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 # Messages
 
@@ -912,17 +912,17 @@ Ini adalah contoh payload untuk list message.
 }
 `
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `title` | Wajib |  |
-| `description` | Wajib |  |
-| `label_menu` | Wajib | Teks untuk menu yang diklik untuk membuka list message |
-| `footer` | Opsional |  |
-| `list` | Wajib | Array of object dari pilihan pada list |
-| `list.title` | Opsional | Judul atau header dari sebuah grup list |
-| `list.items` | Wajib | Array of object dari sebuah grup list |
-| `list.items.id` | Wajib | ID dari sebuah pilihan pada grup list |
-| `list.items.label` | Wajib | Teks dari sebuah pilihan pada grup list |
+| Parameter          | Wajib    | Keterangan                                             |
+| ------------------ | -------- | ------------------------------------------------------ |
+| `title`            | Wajib    |                                                        |
+| `description`      | Wajib    |                                                        |
+| `label_menu`       | Wajib    | Teks untuk menu yang diklik untuk membuka list message |
+| `footer`           | Opsional |                                                        |
+| `list`             | Wajib    | Array of object dari pilihan pada list                 |
+| `list.title`       | Opsional | Judul atau header dari sebuah grup list                |
+| `list.items`       | Wajib    | Array of object dari sebuah grup list                  |
+| `list.items.id`    | Wajib    | ID dari sebuah pilihan pada grup list                  |
+| `list.items.label` | Wajib    | Teks dari sebuah pilihan pada grup list                |
 
 ### Reply Button
 
@@ -941,13 +941,13 @@ Ini adalah contoh payload dari reply button.
 }
 `
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `description` | Wajib |  |
-| `footer` | Opsional |  |
-| `buttons` | Wajib | Array of object dari pilihan pada button |
-| `buttons.items.id` | Wajib | ID dari sebuah pilihan pada grup button |
-| `buttons.items.label` | Wajib | Teks dari sebuah pilihan pada button |
+| Parameter             | Wajib    | Keterangan                               |
+| --------------------- | -------- | ---------------------------------------- |
+| `description`         | Wajib    |                                          |
+| `footer`              | Opsional |                                          |
+| `buttons`             | Wajib    | Array of object dari pilihan pada button |
+| `buttons.items.id`    | Wajib    | ID dari sebuah pilihan pada grup button  |
+| `buttons.items.label` | Wajib    | Teks dari sebuah pilihan pada button     |
 
 ## POST /messages
 
@@ -1573,24 +1573,24 @@ Beberapa batasan untuk pengiriman pesan diantaranya:
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
-| `Content-Type: application/json` | Wajib | Tipe dari request harus `application/json` |
+| Header                            | Wajib | Keterangan                                 |
+| --------------------------------- | ----- | ------------------------------------------ |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token                                  |
+| `Content-Type: application/json`  | Wajib | Tipe dari request harus `application/json` |
 
 ### Body
 
 Body dalam bentuk JSON.
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `phone_number` | Wajib | Nomor WhatsApp tujuan dalam format internasional TANPA tanda `+`. Misal `6281234567890`. Jika mengirim ke Grup maka ini adalah ID dari Grup yang bisa dilihat di [GET /groups](#get-groups). |
-| `message` | Wajib | Pesan yang akan dikirimkan. Jika `message_type` berupa `image` atau `document` maka ini adalah HTTP URL dari image atau dokumen tersebut. |
-| `device_id` | Wajib | Device yang akan digunakan untuk mengirim. |
-| `message_type` | Opsional | Tipe dari pesan yaitu `text`, `image`, `document`, `list`, atau `buttons`. Default adalah `text`. |
-| `caption` | Opsional | Jika tipe pesan adalah `image` Anda dapat menambahkan caption yaitu teks yang akan ditampilkan dibawah gambar. Jika pesan berupa `document` maka caption ini akan menjadi nama file untuk dokumen tersebut. |
-| `is_group_message` | Opsional | Pesan untuk grup atau individu. Jika untuk grup nilainya `true`, sedangkan `false` untuk individu. Default adalah `false` yaitu untuk individu. |
-| `send_at` | Opsional | Jadwal untuk tanggal dan waktu pesan akan dikirim. Default adalah `now`. Contoh agar pesan terkirim pada tanggal 05 Oktober 2021 jam 02:15 dini hari GMT+7 maka nilainya `2021-10-05T02:15:00+07:00`. |
+| Parameter          | Wajib    | Keterangan                                                                                                                                                                                                  |
+| ------------------ | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `phone_number`     | Wajib    | Nomor WhatsApp tujuan dalam format internasional TANPA tanda `+`. Misal `6281234567890`. Jika mengirim ke Grup maka ini adalah ID dari Grup yang bisa dilihat di [GET /groups](#get-groups).                |
+| `message`          | Wajib    | Pesan yang akan dikirimkan. Jika `message_type` berupa `image` atau `document` maka ini adalah HTTP URL dari image atau dokumen tersebut.                                                                   |
+| `device_id`        | Wajib    | Device yang akan digunakan untuk mengirim.                                                                                                                                                                  |
+| `message_type`     | Opsional | Tipe dari pesan yaitu `text`, `image`, `document`, `list`, atau `buttons`. Default adalah `text`.                                                                                                           |
+| `caption`          | Opsional | Jika tipe pesan adalah `image` Anda dapat menambahkan caption yaitu teks yang akan ditampilkan dibawah gambar. Jika pesan berupa `document` maka caption ini akan menjadi nama file untuk dokumen tersebut. |
+| `is_group_message` | Opsional | Pesan untuk grup atau individu. Jika untuk grup nilainya `true`, sedangkan `false` untuk individu. Default adalah `false` yaitu untuk individu.                                                             |
+| `send_at`          | Opsional | Jadwal untuk tanggal dan waktu pesan akan dikirim. Default adalah `now`. Contoh agar pesan terkirim pada tanggal 05 Oktober 2021 jam 02:15 dini hari GMT+7 maka nilainya `2021-10-05T02:15:00+07:00`.       |
 
 ## GET /messages
 
@@ -1747,17 +1747,17 @@ Endpoint ini digunakan untuk mendapatkan semua pesan yang dikirim dengan menggun
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `start_key` | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya. |
-| `status` | Opsional | Status pemrosesan pesan yaitu `pending`, `success`, atau `fail`. Default adalah `success`. |
-| `date` | Opsional | Tanggal pesan dikirim dalam format `YYYY-MM-DD`, contoh `2021-07-10`. |
+| Parameter   | Wajib    | Keterangan                                                                                 |
+| ----------- | -------- | ------------------------------------------------------------------------------------------ |
+| `start_key` | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya.                   |
+| `status`    | Opsional | Status pemrosesan pesan yaitu `pending`, `success`, atau `fail`. Default adalah `success`. |
+| `date`      | Opsional | Tanggal pesan dikirim dalam format `YYYY-MM-DD`, contoh `2021-07-10`.                      |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /messages/MESSAGE_ID
 
@@ -1832,9 +1832,9 @@ Endpoint ini digunakan untuk mendapatkan informasi sebuah message berdasarkan ME
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## Incoming Messages
 
@@ -1986,16 +1986,16 @@ Endpoint untuk melihat pesan yang masuk ke WhatsApp sesuai dengan device ID.
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `device_id` | Wajib | Device ID untuk pesan yang masuk. |
+| Parameter   | Wajib    | Keterangan                                                               |
+| ----------- | -------- | ------------------------------------------------------------------------ |
+| `device_id` | Wajib    | Device ID untuk pesan yang masuk.                                        |
 | `start_key` | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## Batch Messages
 
@@ -2135,19 +2135,19 @@ Endpoint ini digunakan untuk mengirimkan pesan teks, gambar atau file document s
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
-| `Content-Type: application/json` | Wajib | Tipe dari request harus `application/json` |
+| Header                            | Wajib | Keterangan                                 |
+| --------------------------------- | ----- | ------------------------------------------ |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token                                  |
+| `Content-Type: application/json`  | Wajib | Tipe dari request harus `application/json` |
 
 ### Body
 
 Body dalam bentuk JSON.
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `messages` | Wajib | Array of message dari pesan yang akan dikirimkan. Nilai dari setiap tiap atribut `message` sama dengan parameter pada [POST /messages](#post-message) minus atribut `device_id`. |
-| `device_id` | Wajib | Device yang akan digunakan untuk mengirim. |
+| Parameter   | Wajib | Keterangan                                                                                                                                                                       |
+| ----------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `messages`  | Wajib | Array of message dari pesan yang akan dikirimkan. Nilai dari setiap tiap atribut `message` sama dengan parameter pada [POST /messages](#post-message) minus atribut `device_id`. |
+| `device_id` | Wajib | Device yang akan digunakan untuk mengirim.                                                                                                                                       |
 
 ## GET /batch-messages
 
@@ -2298,16 +2298,16 @@ Endpoint ini digunakan untuk melihat semua pesan batch yang telah dikirim. Diman
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `device_id` | Wajib | Pesan batch yang dikirim berdasarkan device id. |
+| Parameter   | Wajib    | Keterangan                                                                    |
+| ----------- | -------- | ----------------------------------------------------------------------------- |
+| `device_id` | Wajib    | Pesan batch yang dikirim berdasarkan device id.                               |
 | `start_key` | Opsional | Nilai dari `meta.last_key` yang digunakan untuk merequest halaman berikutnya. |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /batch-messages/BATCH_ID
 
@@ -2405,15 +2405,15 @@ Endpoint ini digunakan untuk melihat pesan batch berdasarkan BATCH_ID. Informasi
 
 Penjelasan respon dari endpoint ini adalah sebagai berikut.
 
-| Atribut | Keterangan |
-| --- | --- |
-| id | ID dari batch message. |
-| device_id | Device ID yang digunakan untuk mengirim. |
-| created_at | Waktu batch message mulai diproses. |
-| number_of_messages | Jumlah pesan yang dikirimkan pada batch message. |
-| messages | Array of pesan yang dikirimkan. |
+| Atribut            | Keterangan                                                                                                                            |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| id                 | ID dari batch message.                                                                                                                |
+| device_id          | Device ID yang digunakan untuk mengirim.                                                                                              |
+| created_at         | Waktu batch message mulai diproses.                                                                                                   |
+| number_of_messages | Jumlah pesan yang dikirimkan pada batch message.                                                                                      |
+| messages           | Array of pesan yang dikirimkan.                                                                                                       |
 | messages.processed | Jumlah pesan yang sudah diproses, statusnya dapat `success` atau `fail`. Lihat pada API [GET /messages/ID](#get-messages-message_id). |
-| messages.failed | Jumlah pesan yang gagal atau ditolak sebelum sempat diproses. |
+| messages.failed    | Jumlah pesan yang gagal atau ditolak sebelum sempat diproses.                                                                         |
 
 # Webhooks
 
@@ -2449,15 +2449,15 @@ API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaf
 
 Penjelasan dari atribut Webhook Message Response.
 
-| Atribut | Deskripsi |
-| --- | --- |
-| id | ID dari message yang dihasilkan dari [POST /messages](#post-messages) |
-| webhook_type | Tipe dari webhook yaitu `send_message_response`. |
-| status | Status dari pemrosesan pesan. Antara `success` atau `fail`. |
-| message | Pesan dari pemrosesan. |
-| payload | Adalah payload data yang dikirimkan ketika memanggil endpoint [POST /messages](#post-messages). |
-| created_at | Tanggal pemrosesan pesan. |
-| server_time | Tanggal dari server ketika webhook dikirimkan. |
+| Atribut      | Deskripsi                                                                                       |
+| ------------ | ----------------------------------------------------------------------------------------------- |
+| id           | ID dari message yang dihasilkan dari [POST /messages](#post-messages)                           |
+| webhook_type | Tipe dari webhook yaitu `send_message_response`.                                                |
+| status       | Status dari pemrosesan pesan. Antara `success` atau `fail`.                                     |
+| message      | Pesan dari pemrosesan.                                                                          |
+| payload      | Adalah payload data yang dikirimkan ketika memanggil endpoint [POST /messages](#post-messages). |
+| created_at   | Tanggal pemrosesan pesan.                                                                       |
+| server_time  | Tanggal dari server ketika webhook dikirimkan.                                                  |
 
 ## Webhook Incoming Message
 
@@ -2510,26 +2510,26 @@ API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaf
 
 Penjelasan dari atribut Webhook Pesan Masuk.
 
-| Atribut | Deskripsi |
-| --- | --- |
-| id | ID dari message yang diterima. |
-| webhook_type | Tipe dari webhook yaitu `incoming_message`. |
-| payload | Adalah payload data dari pesan masuk yang diterima oleh API PakaiWA.web.id. |
-| payload.id | ID dari pesan yang diterima. |
-| payload.sender | Nomor WhatsApp pengirim. |
-| payload.message_type | Tipe dari pesan. Contoh: `text`, `image`, `document`, `video`, `contact`, `location`, ~`list_response`~, ~`buttons_response`~. |
-| payload.from_me | Apakah pesan dari nomor itu sendiri, biasanya digunakan untuk pesan pada grup. Nilainya `true` atau `false`. |
-| payload.text | Isi dari pesan yang bertipe `text`. |
-| payload.caption | Deskripsi dari pesan bertipe `image` atau `video`. |
-| payload.is_group_message | Apakah pesan dari group, nilainya `true` atau `false`. |
-| payload.group_id | ID dari group jika ini merupakan pesan dari grup. |
-| payload.timestamp | Unix timestamp waktu pesan dikirim. |
-| payload.contact | Pesan yang berisi data contact. |
-| payload.location | Pesan yang berisi koordinat lokasi. |
-| payload.meta | Informasi tambahan pada pesan yang masuk. |
-| payload.interactive_response | Balasan dari sebuah pesan interaktif (list atau buttons) |
-| created_at | Tanggal pesan diterima. |
-| server_time | Tanggal dari server ketika webhook dikirimkan. |
+| Atribut                      | Deskripsi                                                                                                                      |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| id                           | ID dari message yang diterima.                                                                                                 |
+| webhook_type                 | Tipe dari webhook yaitu `incoming_message`.                                                                                    |
+| payload                      | Adalah payload data dari pesan masuk yang diterima oleh API PakaiWA.web.id.                                                    |
+| payload.id                   | ID dari pesan yang diterima.                                                                                                   |
+| payload.sender               | Nomor WhatsApp pengirim.                                                                                                       |
+| payload.message_type         | Tipe dari pesan. Contoh: `text`, `image`, `document`, `video`, `contact`, `location`, ~`list_response`~, ~`buttons_response`~. |
+| payload.from_me              | Apakah pesan dari nomor itu sendiri, biasanya digunakan untuk pesan pada grup. Nilainya `true` atau `false`.                   |
+| payload.text                 | Isi dari pesan yang bertipe `text`.                                                                                            |
+| payload.caption              | Deskripsi dari pesan bertipe `image` atau `video`.                                                                             |
+| payload.is_group_message     | Apakah pesan dari group, nilainya `true` atau `false`.                                                                         |
+| payload.group_id             | ID dari group jika ini merupakan pesan dari grup.                                                                              |
+| payload.timestamp            | Unix timestamp waktu pesan dikirim.                                                                                            |
+| payload.contact              | Pesan yang berisi data contact.                                                                                                |
+| payload.location             | Pesan yang berisi koordinat lokasi.                                                                                            |
+| payload.meta                 | Informasi tambahan pada pesan yang masuk.                                                                                      |
+| payload.interactive_response | Balasan dari sebuah pesan interaktif (list atau buttons)                                                                       |
+| created_at                   | Tanggal pesan diterima.                                                                                                        |
+| server_time                  | Tanggal dari server ketika webhook dikirimkan.                                                                                 |
 
 ## Incoming Message Rules
 
@@ -2604,14 +2604,14 @@ API PakaiWA.web.id akan melakukan `POST` request ke URL webhook yang telah didaf
 
 Penjelasan dari atribut webhook perubahan status perangkat.
 
-| Atribut | Deskripsi |
-| --- | --- |
-| webhook_type | Tipe dari webhook yaitu `device_status_changed`. |
-| device_id | ID dari device yang statusnya berubah. |
-| status | Status dari device tersebut, antara `connected` atau `disconnected`. |
-| phone_number | Nomor WhatsApp dari device tersebut. |
-| changed_at | Waktu status berubah. |
-| server_time | Waktu dari server ketika pengiriman dilakukan. |
+| Atribut      | Deskripsi                                                            |
+| ------------ | -------------------------------------------------------------------- |
+| webhook_type | Tipe dari webhook yaitu `device_status_changed`.                     |
+| device_id    | ID dari device yang statusnya berubah.                               |
+| status       | Status dari device tersebut, antara `connected` atau `disconnected`. |
+| phone_number | Nomor WhatsApp dari device tersebut.                                 |
+| changed_at   | Waktu status berubah.                                                |
+| server_time  | Waktu dari server ketika pengiriman dilakukan.                       |
 
 <aside class="notice">
 Ketika Anda tidak menambahkan webhook URL maka tidak ada proses pengiriman event yang dilakukan oleh API PakaiWA.web.id.
@@ -2792,20 +2792,20 @@ akan menimpa nilai yang lama.
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
-| `Content-Type: application/json` | Wajib | Tipe dari request harus `application/json` |
+| Header                            | Wajib | Keterangan                                 |
+| --------------------------------- | ----- | ------------------------------------------ |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token                                  |
+| `Content-Type: application/json`  | Wajib | Tipe dari request harus `application/json` |
 
 ### Body
 
 Body dalam bentuk JSON.
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `webhook_url` | Wajib | Alamat webhook URL yang akan dipanggil untuk menerima even dari API PakaiWA.web.id |
-| `process_message_with_media` | Opsional | Apakah pesan berbentuk media (image, document, audio, video) akan dikirim ke webhook. Nilai `true` untuk diproses dan `false` jika tidak ingin diproses. Default adalah `false`. |
-| `allowed_senders` | Opsional | Daftar nomor pengirim yang pesannya akan dikirimkan ke webhook. Dapat berupa nomor invididu seperti `62123457890` atau Group ID. Gunakan koma untuk lebih dari satu nomor contoh `621234567890,62987654321`. Default `*` yang berarti webhook akan dikirim ketika ada pesan masuk dari siapa saja (individu atau group). |
+| Parameter                    | Wajib    | Keterangan                                                                                                                                                                                                                                                                                                               |
+| ---------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `webhook_url`                | Wajib    | Alamat webhook URL yang akan dipanggil untuk menerima even dari API PakaiWA.web.id                                                                                                                                                                                                                                       |
+| `process_message_with_media` | Opsional | Apakah pesan berbentuk media (image, document, audio, video) akan dikirim ke webhook. Nilai `true` untuk diproses dan `false` jika tidak ingin diproses. Default adalah `false`.                                                                                                                                         |
+| `allowed_senders`            | Opsional | Daftar nomor pengirim yang pesannya akan dikirimkan ke webhook. Dapat berupa nomor invididu seperti `62123457890` atau Group ID. Gunakan koma untuk lebih dari satu nomor contoh `621234567890,62987654321`. Default `*` yang berarti webhook akan dikirim ketika ada pesan masuk dari siapa saja (individu atau group). |
 
 <aside class="notice">
 Jika Webhook URL yang Anda masukkan memerlukan HTTP Basic Authentication maka gunakan URL dengan format `https://user:password@YOUR_DOMAIN/my/webhook`. Sebagai alternatif maka sebuah api key/token dapat digunakan untuk mengamankan endpoint, misal `https://YOUR_DOMAIN/my/webhook?token=SECRET_TOKEN`
@@ -2936,9 +2936,9 @@ notifikasi status pengeriman pesan ketika tidak ada webhook yang terdaftar.
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /webhook-responses
 
@@ -3192,19 +3192,19 @@ Endpoint ini digunakan untuk mendapatkan respon yang diterima oleh API PakaiWA.w
 
 ### Query String Parameter
 
-| Parameter | Wajib | Keterangan |
-| --- | --- | --- |
-| `start_key` | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya. |
-| `webhook_type` | Opsional | Tipe dari webhook response. Default adalah `send_message_response`. |
-| `status` | Opsional | Status pemanggilan webhook yaitu`success` atau `fail`. Default adalah `success`. |
-| `device_id` | Opsional | ID dari device yang digunakan. Wajib diisi ketika parameter `message_id` digunakan. |
-| `message_id` | Opsional | ID pesan yang didapat ketika memanggil endpoint [POST /messages](#post-messages). |
+| Parameter      | Wajib    | Keterangan                                                                          |
+| -------------- | -------- | ----------------------------------------------------------------------------------- |
+| `start_key`    | Opsional | Nilai dari `last_key` yang digunakan untuk merequest halaman berikutnya.            |
+| `webhook_type` | Opsional | Tipe dari webhook response. Default adalah `send_message_response`.                 |
+| `status`       | Opsional | Status pemanggilan webhook yaitu`success` atau `fail`. Default adalah `success`.    |
+| `device_id`    | Opsional | ID dari device yang digunakan. Wajib diisi ketika parameter `message_id` digunakan. |
+| `message_id`   | Opsional | ID pesan yang didapat ketika memanggil endpoint [POST /messages](#post-messages).   |
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 ## GET /webhook-response/WEBHOOK_RESPONSE_ID
 
@@ -3293,9 +3293,9 @@ Endpoint ini digunakan untuk mendapatkan sebuah respon webhook yang dikirimkan A
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 # Quotas
 
@@ -3381,9 +3381,9 @@ Endpoint ini digunakan untuk mengetahui jumlah quota pengiriman untuk akun Anda 
 
 ### Header Parameter
 
-| Header | Wajib | Keterangan |
-| --- | --- | --- |
-| `Authorization: Bearer API_TOKEN` | Wajib | API Token |
+| Header                            | Wajib | Keterangan |
+| --------------------------------- | ----- | ---------- |
+| `Authorization: Bearer API_TOKEN` | Wajib | API Token  |
 
 # Reconnect
 
@@ -3530,11 +3530,11 @@ Content-Type: application/json
 
 Pada API PakaiWA.web.id setiap request yang berhasil akan mengembalikan response HTTP code 2XX. Sedangkan jika terjadi error maka HTTP code yang dikembalikan adalah 4XX atau 5XX.
 
-| Error Code | Keterangan |
-| --- | --- |
-| 400 | Bad Request -- Request yang dilakukan tidak sesuai. |
-| 401 | Unauthorized -- API Token salah. |
-| 403 | Forbidden -- Tidak ada akses untuk URL yang diminta. |
-| 404 | Not Found -- Tidak ada halaman yang dimaksud. |
-| 429 | Too Many Requests -- Jumlah request yang dilakukan melebihi batas yang ditentukan. |
-| 500 | Internal Server Error -- Terjadi kesalahan pada server API PakaiWA.web.id. |
+| Error Code | Keterangan                                                                         |
+| ---------- | ---------------------------------------------------------------------------------- |
+| 400        | Bad Request -- Request yang dilakukan tidak sesuai.                                |
+| 401        | Unauthorized -- API Token salah.                                                   |
+| 403        | Forbidden -- Tidak ada akses untuk URL yang diminta.                               |
+| 404        | Not Found -- Tidak ada halaman yang dimaksud.                                      |
+| 429        | Too Many Requests -- Jumlah request yang dilakukan melebihi batas yang ditentukan. |
+| 500        | Internal Server Error -- Terjadi kesalahan pada server API PakaiWA.web.id.         |
